@@ -1,55 +1,55 @@
 {
-  "total_matches": 1657,
+  "total_matches": 1660,
   "date_range": [
     "2026-07-19",
     "2026-11-28"
   ],
   "metrics": {
-    "brier": 0.5721,
-    "weighted_brier": 0.5688,
-    "rps": 0.1974,
-    "weighted_rps": 0.1965,
-    "log_loss": 0.9641,
-    "hit_rate": 0.554,
-    "ece": 0.0261
+    "brier": 0.5722,
+    "weighted_brier": 0.569,
+    "rps": 0.1973,
+    "weighted_rps": 0.1964,
+    "log_loss": 0.9644,
+    "hit_rate": 0.5536,
+    "ece": 0.026
   },
   "draw_analysis": {
-    "actual_draws": 389,
-    "actual_draw_rate": 0.2348,
+    "actual_draws": 391,
+    "actual_draw_rate": 0.2355,
     "predicted_draws": 44,
-    "predicted_draw_rate": 0.0266,
+    "predicted_draw_rate": 0.0265,
     "max_draw_prob": 0.5081,
     "avg_draw_prob": 0.2457,
-    "draw_calibration_gap": 0.0109,
-    "avg_market_draw": 0.2333,
+    "draw_calibration_gap": 0.0101,
+    "avg_market_draw": 0.2332,
     "market_high_draw_n": 272,
     "market_high_draw_actual": 90,
     "market_high_draw_rate": 0.3309
   },
   "strategy_comparison": {
     "model": {
-      "hit_rate": 0.5522,
-      "n": 1657
+      "hit_rate": 0.5518,
+      "n": 1660
     },
     "market": {
-      "hit_rate": 0.5583,
-      "n": 1519
+      "hit_rate": 0.5578,
+      "n": 1522
     },
     "hybrid_v2": {
-      "hit_rate": 0.5194,
-      "n": 1519
+      "hit_rate": 0.5191,
+      "n": 1522
     },
     "market_d28": {
-      "hit_rate": 0.5306,
-      "n": 1519
+      "hit_rate": 0.5302,
+      "n": 1522
     }
   },
   "by_league": {
     "西甲": {
-      "n": 125,
-      "hit_rate": 0.536,
-      "brier": 0.563,
-      "rps": 0.1908
+      "n": 126,
+      "hit_rate": 0.5397,
+      "brier": 0.5607,
+      "rps": 0.1902
     },
     "意甲": {
       "n": 121,
@@ -64,16 +64,16 @@
       "rps": 0.189
     },
     "英超": {
-      "n": 102,
-      "hit_rate": 0.4902,
-      "brier": 0.6182,
-      "rps": 0.2058
+      "n": 103,
+      "hit_rate": 0.4854,
+      "brier": 0.6211,
+      "rps": 0.2054
     },
     "德甲": {
-      "n": 94,
-      "hit_rate": 0.5638,
-      "brier": 0.5817,
-      "rps": 0.2042
+      "n": 95,
+      "hit_rate": 0.5579,
+      "brier": 0.5844,
+      "rps": 0.2036
     },
     "欧国联": {
       "n": 92,

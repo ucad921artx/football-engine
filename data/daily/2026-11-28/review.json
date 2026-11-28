@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "n_matches": 16,
-  "hit_rate": 0.75,
-  "hits": 12,
+  "n_matches": 19,
+  "hit_rate": 0.6842,
+  "hits": 13,
   "source_brier": {
-    "model": 0.5564,
-    "market": 0.5238,
-    "djyy": 0.5585,
-    "final": 0.5429
+    "model": 0.5758,
+    "market": 0.55,
+    "djyy": 0.5826,
+    "final": 0.5641
   },
   "by_league": {
     "日职": {
@@ -29,10 +29,10 @@
       "avg_brier": 0.654
     },
     "西甲": {
-      "n": 1,
-      "hit_rate": 0.0,
-      "wilson_lower": 0.0,
-      "avg_brier": 0.883
+      "n": 2,
+      "hit_rate": 0.5,
+      "wilson_lower": 0.0945,
+      "avg_brier": 0.5788
     },
     "意甲": {
       "n": 2,
@@ -41,16 +41,16 @@
       "avg_brier": 0.326
     },
     "德甲": {
-      "n": 4,
-      "hit_rate": 0.75,
-      "wilson_lower": 0.3006,
-      "avg_brier": 0.6186
+      "n": 5,
+      "hit_rate": 0.6,
+      "wilson_lower": 0.2307,
+      "avg_brier": 0.6626
     },
     "英超": {
-      "n": 2,
-      "hit_rate": 1.0,
-      "wilson_lower": 0.3424,
-      "avg_brier": 0.39
+      "n": 3,
+      "hit_rate": 0.6667,
+      "wilson_lower": 0.2077,
+      "avg_brier": 0.5656
     },
     "葡超": {
       "n": 1,
@@ -73,16 +73,16 @@
       "avg_brier": 0.6063
     },
     "mid": {
-      "n": 12,
-      "hit_rate": 0.8333,
-      "wilson_lower": 0.552,
-      "avg_brier": 0.514
+      "n": 14,
+      "hit_rate": 0.7143,
+      "wilson_lower": 0.4535,
+      "avg_brier": 0.5659
     },
     "high": {
-      "n": 2,
-      "hit_rate": 0.5,
-      "wilson_lower": 0.0945,
-      "avg_brier": 0.6533
+      "n": 3,
+      "hit_rate": 0.6667,
+      "wilson_lower": 0.2077,
+      "avg_brier": 0.527
     }
   },
   "by_odds_band": {
@@ -99,16 +99,16 @@
       "avg_brier": 0.5884
     },
     "L1 大热(<1.5)": {
+      "n": 6,
+      "hit_rate": 0.6667,
+      "wilson_lower": 0.3,
+      "avg_brier": 0.5416
+    },
+    "L2 热(1.5-1.8)": {
       "n": 5,
       "hit_rate": 0.6,
       "wilson_lower": 0.2307,
-      "avg_brier": 0.595
-    },
-    "L2 热(1.5-1.8)": {
-      "n": 3,
-      "hit_rate": 1.0,
-      "wilson_lower": 0.4385,
-      "avg_brier": 0.4357
+      "avg_brier": 0.6125
     }
   },
   "score_stats": {
@@ -136,25 +136,25 @@
     }
   },
   "market_signal_stats": {
-    "n": 16,
-    "hits": 8
+    "n": 19,
+    "hits": 9
   },
   "layered": {
-    "log_loss_final": 0.9245,
-    "rps_final": 0.2066,
-    "rps_market": 0.199,
+    "log_loss_final": 0.9563,
+    "rps_final": 0.196,
+    "rps_market": 0.1888,
     "goal_framework": {
-      "n": 16,
-      "hits": 10
+      "n": 19,
+      "hits": 13
     },
     "prob_bands": {
       "40-50%": {
-        "n": 9,
-        "hit_rate": 0.8889
+        "n": 10,
+        "hit_rate": 0.8
       },
       "50-60%": {
-        "n": 5,
-        "hit_rate": 0.6
+        "n": 7,
+        "hit_rate": 0.5714
       },
       "<40%": {
         "n": 2,
@@ -163,8 +163,8 @@
     },
     "freshness_groups": {
       "ok": {
-        "n": 9,
-        "hit_rate": 0.7778
+        "n": 12,
+        "hit_rate": 0.6667
       },
       "watch": {
         "n": 7,
@@ -174,18 +174,18 @@
   },
   "biases": [
     {
-      "dimension": "outcome",
-      "key": "all",
-      "outcome": "draw",
-      "predicted_avg": 0.2536,
-      "actual_rate": 0.125,
-      "gap": 0.1286,
-      "n": 16,
-      "severity": "warn",
-      "suggested_action": "increase market_weight (trust market on draws)"
+      "dimension": "league",
+      "key": "德甲",
+      "outcome": "home",
+      "predicted_avg": 0.3897,
+      "actual_rate": 0.6,
+      "gap": -0.2103,
+      "n": 5,
+      "severity": "critical",
+      "suggested_action": "increase home_adv_weight"
     }
   ],
   "total_pnl": 0.0,
-  "generated_at": "2026-11-28T19:03:59.983488",
-  "sha256": "3fb6044e9d09ef9d54ac374cc3781b35"
+  "generated_at": "2026-11-28T20:02:50.960907",
+  "sha256": "42e4c0123dddfa7ec6345a6ac13491fa"
 }

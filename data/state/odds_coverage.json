@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:55:41",
+  "generated_at": "2026-11-28T23:53:52",
   "total_matches": 2283,
   "no_kickoff_time": 0,
   "snapshots": {
@@ -8,9 +8,9 @@
     "max": 27,
     "dist": {
       "1": 225,
-      "2": 406,
+      "2": 405,
       "3": 520,
-      "4": 405,
+      "4": 406,
       "5": 244,
       "6": 133,
       "7": 108,
@@ -44,7 +44,7 @@
   "lead_to_kickoff_hours": {
     "median_last": 10.25,
     "p10_last": 2.59,
-    "p90_last": 15.94,
+    "p90_last": 15.73,
     "median_first": 23.44
   },
   "closing_coverage": {

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T15:00:23",
+  "generated_at": "2026-11-28T15:58:25",
   "total_matches": 2254,
   "no_kickoff_time": 0,
   "snapshots": {
-    "mean": 4.13,
+    "mean": 4.14,
     "median": 4,
     "max": 27,
     "dist": {
@@ -11,21 +11,22 @@
       "2": 393,
       "3": 512,
       "4": 405,
-      "5": 244,
-      "6": 133,
+      "5": 243,
+      "6": 134,
       "7": 107,
-      "8": 82,
-      "9": 57,
-      "10": 37,
+      "8": 80,
+      "9": 59,
+      "10": 36,
       "11": 30,
       "12": 12,
-      "13": 8,
-      "14": 5,
-      "15": 4,
+      "13": 9,
+      "14": 2,
+      "15": 7,
       "16": 1,
-      "17": 3,
+      "17": 2,
+      "18": 1,
       "20": 1,
-      "22": 1,
+      "23": 1,
       "27": 1
     }
   },
@@ -38,10 +39,10 @@
   "gap_hours": {
     "median": 4.0,
     "mean": 4.83,
-    "p90": 9.59
+    "p90": 9.62
   },
   "lead_to_kickoff_hours": {
-    "median_last": 10.22,
+    "median_last": 10.18,
     "p10_last": 2.54,
     "p90_last": 15.33,
     "median_first": 23.41
@@ -50,15 +51,15 @@
     "window_h": 2.0,
     "n": 82,
     "ratio": 0.0371,
-    "assessable": 2211,
-    "pending_kickoff": 43,
+    "assessable": 2213,
+    "pending_kickoff": 41,
     "post_kickoff_last": 95,
     "stopped_before_kickoff": 2159
   },
   "near_close_coverage": {
     "window_h": 6.0,
     "n": 424,
-    "ratio": 0.1918
+    "ratio": 0.1916
   },
   "last_collection_day_offset": {
     "0": 883,
@@ -72,7 +73,7 @@
     },
     "1": {
       "n": 197,
-      "median_lead": 10.35
+      "median_lead": 10.25
     },
     "2": {
       "n": 259,
@@ -132,7 +133,7 @@
     },
     "16": {
       "n": 27,
-      "median_lead": 1.66
+      "median_lead": 1.5
     },
     "17": {
       "n": 20,
@@ -148,7 +149,7 @@
     },
     "20": {
       "n": 87,
-      "median_lead": 5.09
+      "median_lead": 5.0
     },
     "21": {
       "n": 149,
@@ -156,11 +157,11 @@
     },
     "22": {
       "n": 174,
-      "median_lead": 7.33
+      "median_lead": 7.31
     },
     "23": {
       "n": 122,
-      "median_lead": 8.0
+      "median_lead": 7.9
     }
   },
   "healthy": false,

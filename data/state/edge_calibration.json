@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T15:12:33",
-  "n_settled": 1526,
-  "n_positive_edge": 120,
+  "generated_at": "2026-11-28T16:09:58",
+  "n_settled": 1532,
+  "n_positive_edge": 121,
   "edge_buckets": [
     {
       "bucket": "[0.00,0.02)",
@@ -13,11 +13,11 @@
     },
     {
       "bucket": "[0.02,0.05)",
-      "n": 17,
-      "actual_hit_rate": 0.2941,
-      "required_hit_rate": 0.4822,
-      "ev_gap": -0.1881,
-      "roi_proxy": -0.3901
+      "n": 18,
+      "actual_hit_rate": 0.2778,
+      "required_hit_rate": 0.4764,
+      "ev_gap": -0.1986,
+      "roi_proxy": -0.4169
     },
     {
       "bucket": "[0.05,0.10)",
@@ -39,27 +39,27 @@
   "prob_buckets": [
     {
       "bucket": "[0.30,0.40)",
-      "n": 211,
-      "actual_hit_rate": 0.4171,
-      "required_hit_rate": 0.4402,
-      "ev_gap": -0.0232,
-      "roi_proxy": -0.0526
+      "n": 212,
+      "actual_hit_rate": 0.4151,
+      "required_hit_rate": 0.4399,
+      "ev_gap": -0.0248,
+      "roi_proxy": -0.0564
     },
     {
       "bucket": "[0.40,0.50)",
-      "n": 514,
-      "actual_hit_rate": 0.4864,
+      "n": 517,
+      "actual_hit_rate": 0.4894,
       "required_hit_rate": 0.5217,
-      "ev_gap": -0.0353,
-      "roi_proxy": -0.0677
+      "ev_gap": -0.0323,
+      "roi_proxy": -0.0619
     },
     {
       "bucket": "[0.50,0.60)",
-      "n": 379,
+      "n": 381,
       "actual_hit_rate": 0.5013,
-      "required_hit_rate": 0.5971,
-      "ev_gap": -0.0958,
-      "roi_proxy": -0.1604
+      "required_hit_rate": 0.598,
+      "ev_gap": -0.0967,
+      "roi_proxy": -0.1617
     },
     {
       "bucket": "[0.60,0.70)",

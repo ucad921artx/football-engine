@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T15:00:58",
+  "generated_at": "2026-11-28T15:59:03",
   "healthy": true,
   "coverage": 0.8696,
   "enrich_success": 1.0,
@@ -25,7 +25,7 @@
   "snapshot_probs": 0,
   "snapshot_total": 23,
   "snapshot_age_h": 0.2,
-  "snapshot_updated_at": "2026-11-28T15:10:04",
+  "snapshot_updated_at": "2026-11-28T16:07:26",
   "live_channel_used": true,
   "fallback": "live"
 }

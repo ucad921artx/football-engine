@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:12:50.471117+00:00",
+  "generated_at": "2026-11-28T16:10:12.836134+00:00",
   "parlay": {
     "n_tickets": 143,
     "n_pending": 9,
@@ -5540,7 +5540,7 @@
         "pending": true,
         "leg_results": [
           null,
-          null
+          false
         ],
         "return": 0.0,
         "legs": [
@@ -5560,7 +5560,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.65,
-            "hit": null
+            "hit": false
           }
         ]
       },
@@ -5576,7 +5576,7 @@
         "pending": true,
         "leg_results": [
           null,
-          null
+          false
         ],
         "return": 0.0,
         "legs": [
@@ -5596,7 +5596,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.65,
-            "hit": null
+            "hit": false
           }
         ]
       },
@@ -5613,7 +5613,7 @@
         "leg_results": [
           null,
           null,
-          null
+          false
         ],
         "return": 0.0,
         "legs": [
@@ -5642,7 +5642,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.65,
-            "hit": null
+            "hit": false
           }
         ]
       },
@@ -5659,7 +5659,7 @@
         "leg_results": [
           null,
           null,
-          null
+          false
         ],
         "return": 0.0,
         "legs": [
@@ -5688,7 +5688,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.65,
-            "hit": null
+            "hit": false
           }
         ]
       }
@@ -36470,7 +36470,7 @@
             "pending": true,
             "leg_results": [
               null,
-              null
+              false
             ],
             "return": 0.0,
             "legs": [
@@ -36490,7 +36490,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.65,
-                "hit": null
+                "hit": false
               }
             ]
           },
@@ -36506,7 +36506,7 @@
             "pending": true,
             "leg_results": [
               null,
-              null
+              false
             ],
             "return": 0.0,
             "legs": [
@@ -36526,7 +36526,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.65,
-                "hit": null
+                "hit": false
               }
             ]
           },
@@ -36543,7 +36543,7 @@
             "leg_results": [
               null,
               null,
-              null
+              false
             ],
             "return": 0.0,
             "legs": [
@@ -36572,7 +36572,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.65,
-                "hit": null
+                "hit": false
               }
             ]
           },
@@ -36589,7 +36589,7 @@
             "leg_results": [
               null,
               null,
-              null
+              false
             ],
             "return": 0.0,
             "legs": [
@@ -36618,7 +36618,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.65,
-                "hit": null
+                "hit": false
               }
             ]
           }

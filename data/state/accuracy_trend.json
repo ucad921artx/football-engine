@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-11-28",
-  "total_matches": 1641,
+  "total_matches": 1647,
   "date_range": [
     "2026-07-19",
-    "2026-11-27"
+    "2026-11-28"
   ],
   "overall": {
-    "hit_rate": 0.5503,
+    "hit_rate": 0.5507,
     "brier_final": 0.5723,
     "brier_model": 0.6165,
-    "brier_market": 0.5682,
-    "brier_djyy": 0.6167
+    "brier_market": 0.568,
+    "brier_djyy": 0.6155
   },
   "daily": [
     {
@@ -1536,33 +1536,45 @@
       "brier_market": 0.8403,
       "brier_djyy": 0.6551,
       "pnl": -50.0
+    },
+    {
+      "date": "2026-11-28",
+      "n": 6,
+      "hits": 4,
+      "hit_rate": 0.6667,
+      "cum_hit_rate": 0.5507,
+      "brier_final": 0.574,
+      "brier_model": 0.5956,
+      "brier_market": 0.5172,
+      "brier_djyy": 0.5198,
+      "pnl": 0.0
     }
   ],
   "rolling7": {
-    "n": 92,
-    "hit_rate": 0.5326,
-    "brier_final": 0.5719,
+    "n": 76,
+    "hit_rate": 0.5658,
+    "brier_final": 0.5642,
     "pnl": -50.0
   },
   "prev7": {
-    "n": 61,
-    "hit_rate": 0.5902,
-    "brier_final": 0.55,
+    "n": 67,
+    "hit_rate": 0.5224,
+    "brier_final": 0.5739,
     "pnl": -50.0
   },
-  "verdict": "命中率下降 -6pt",
+  "verdict": "命中率提升 +4pt",
   "by_league": [
     {
       "layer": "西甲",
-      "n": 124,
-      "hit_rate": 0.5403,
-      "brier_final": 0.5604
+      "n": 125,
+      "hit_rate": 0.536,
+      "brier_final": 0.563
     },
     {
       "layer": "意甲",
-      "n": 119,
-      "hit_rate": 0.6303,
-      "brier_final": 0.53
+      "n": 120,
+      "hit_rate": 0.6333,
+      "brier_final": 0.5285
     },
     {
       "layer": "欧冠",
@@ -1613,16 +1625,16 @@
       "brier_final": 0.6554
     },
     {
+      "layer": "日职",
+      "n": 58,
+      "hit_rate": 0.5345,
+      "brier_final": 0.6208
+    },
+    {
       "layer": "瑞典超",
       "n": 57,
       "hit_rate": 0.4386,
       "brier_final": 0.6546
-    },
-    {
-      "layer": "日职",
-      "n": 56,
-      "hit_rate": 0.5357,
-      "brier_final": 0.6219
     },
     {
       "layer": "葡超",
@@ -1644,9 +1656,9 @@
     },
     {
       "layer": "英冠",
-      "n": 51,
-      "hit_rate": 0.4706,
-      "brier_final": 0.6152
+      "n": 52,
+      "hit_rate": 0.4808,
+      "brier_final": 0.6132
     },
     {
       "layer": "芬超",
@@ -1715,6 +1727,12 @@
       "brier_final": 0.6616
     },
     {
+      "layer": "澳超",
+      "n": 16,
+      "hit_rate": 0.5,
+      "brier_final": 0.6088
+    },
+    {
       "layer": "日联赛杯",
       "n": 15,
       "hit_rate": 0.7333,
@@ -1725,12 +1743,6 @@
       "n": 15,
       "hit_rate": 0.7333,
       "brier_final": 0.4304
-    },
-    {
-      "layer": "澳超",
-      "n": 15,
-      "hit_rate": 0.4667,
-      "brier_final": 0.6149
     },
     {
       "layer": "巴西杯",
@@ -1850,9 +1862,9 @@
     },
     {
       "layer": "L1 大热(<1.5)",
-      "n": 239,
-      "hit_rate": 0.7071,
-      "brier_final": 0.4435
+      "n": 241,
+      "hit_rate": 0.7054,
+      "brier_final": 0.4449
     },
     {
       "layer": "L2 热(1.5-1.8)",
@@ -1862,15 +1874,15 @@
     },
     {
       "layer": "L3 中(1.8-2.2)",
-      "n": 146,
-      "hit_rate": 0.4589,
-      "brier_final": 0.6355
+      "n": 149,
+      "hit_rate": 0.4698,
+      "brier_final": 0.6331
     },
     {
       "layer": "L4 冷(2.2-3.0)",
-      "n": 93,
-      "hit_rate": 0.4409,
-      "brier_final": 0.6542
+      "n": 94,
+      "hit_rate": 0.4362,
+      "brier_final": 0.6543
     },
     {
       "layer": "3.0+",
@@ -1882,9 +1894,9 @@
   "by_conf_tier": [
     {
       "layer": "mid",
-      "n": 779,
-      "hit_rate": 0.4801,
-      "brier_final": 0.6268
+      "n": 784,
+      "hit_rate": 0.4821,
+      "brier_final": 0.6264
     },
     {
       "layer": "high",
@@ -1894,8 +1906,8 @@
     },
     {
       "layer": "low",
-      "n": 220,
-      "hit_rate": 0.4318,
+      "n": 221,
+      "hit_rate": 0.4299,
       "brier_final": 0.6592
     }
   ]

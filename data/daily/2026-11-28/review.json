@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "n_matches": 19,
-  "hit_rate": 0.6842,
-  "hits": 13,
+  "n_matches": 23,
+  "hit_rate": 0.6087,
+  "hits": 14,
   "source_brier": {
-    "model": 0.5758,
-    "market": 0.55,
-    "djyy": 0.5826,
-    "final": 0.5641
+    "model": 0.588,
+    "market": 0.5641,
+    "djyy": 0.582,
+    "final": 0.5756
   },
   "by_league": {
     "日职": {
@@ -35,10 +35,10 @@
       "avg_brier": 0.5788
     },
     "意甲": {
-      "n": 2,
+      "n": 3,
       "hit_rate": 1.0,
-      "wilson_lower": 0.3424,
-      "avg_brier": 0.326
+      "wilson_lower": 0.4385,
+      "avg_brier": 0.3044
     },
     "德甲": {
       "n": 5,
@@ -63,26 +63,44 @@
       "hit_rate": 1.0,
       "wilson_lower": 0.2065,
       "avg_brier": 0.4822
+    },
+    "法甲": {
+      "n": 1,
+      "hit_rate": 0.0,
+      "wilson_lower": 0.0,
+      "avg_brier": 0.7468
+    },
+    "荷甲": {
+      "n": 1,
+      "hit_rate": 0.0,
+      "wilson_lower": 0.0,
+      "avg_brier": 0.866
+    },
+    "解放者杯": {
+      "n": 1,
+      "hit_rate": 0.0,
+      "wilson_lower": 0.0,
+      "avg_brier": 0.6486
     }
   },
   "by_confidence_tier": {
     "low": {
-      "n": 2,
-      "hit_rate": 0.5,
-      "wilson_lower": 0.0945,
-      "avg_brier": 0.6063
+      "n": 3,
+      "hit_rate": 0.3333,
+      "wilson_lower": 0.0615,
+      "avg_brier": 0.6204
     },
     "mid": {
-      "n": 14,
-      "hit_rate": 0.7143,
-      "wilson_lower": 0.4535,
-      "avg_brier": 0.5659
+      "n": 16,
+      "hit_rate": 0.625,
+      "wilson_lower": 0.3864,
+      "avg_brier": 0.596
     },
     "high": {
-      "n": 3,
-      "hit_rate": 0.6667,
-      "wilson_lower": 0.2077,
-      "avg_brier": 0.527
+      "n": 4,
+      "hit_rate": 0.75,
+      "wilson_lower": 0.3006,
+      "avg_brier": 0.4606
     }
   },
   "by_odds_band": {
@@ -99,31 +117,39 @@
       "avg_brier": 0.5884
     },
     "L1 大热(<1.5)": {
-      "n": 6,
-      "hit_rate": 0.6667,
-      "wilson_lower": 0.3,
-      "avg_brier": 0.5416
+      "n": 7,
+      "hit_rate": 0.7143,
+      "wilson_lower": 0.3589,
+      "avg_brier": 0.5015
     },
     "L2 热(1.5-1.8)": {
-      "n": 5,
-      "hit_rate": 0.6,
-      "wilson_lower": 0.2307,
-      "avg_brier": 0.6125
+      "n": 7,
+      "hit_rate": 0.4286,
+      "wilson_lower": 0.1582,
+      "avg_brier": 0.6679
+    },
+    "L5 深冷(≥3.0)": {
+      "n": 1,
+      "hit_rate": 0.0,
+      "wilson_lower": 0.0,
+      "avg_brier": 0.6486
     }
   },
   "score_stats": {
     "top1": 1,
     "top3": 6,
-    "top5": 6,
-    "top8": 8,
-    "any": 8
+    "top5": 8,
+    "top8": 11,
+    "any": 11
   },
   "score_rank_hist": {
     "3": 2,
     "7": 1,
     "8": 1,
     "2": 3,
-    "1": 1
+    "1": 1,
+    "6": 1,
+    "4": 2
   },
   "score_source_stats": {
     "djyy": {
@@ -131,44 +157,44 @@
       "hits": 0
     },
     "mc": {
-      "n": 8,
-      "hits": 6
+      "n": 11,
+      "hits": 8
     }
   },
   "market_signal_stats": {
-    "n": 19,
-    "hits": 9
+    "n": 23,
+    "hits": 10
   },
   "layered": {
-    "log_loss_final": 0.9563,
-    "rps_final": 0.196,
-    "rps_market": 0.1888,
+    "log_loss_final": 0.9744,
+    "rps_final": 0.1995,
+    "rps_market": 0.1922,
     "goal_framework": {
-      "n": 19,
-      "hits": 13
+      "n": 23,
+      "hits": 16
     },
     "prob_bands": {
       "40-50%": {
-        "n": 10,
-        "hit_rate": 0.8
+        "n": 12,
+        "hit_rate": 0.6667
       },
       "50-60%": {
-        "n": 7,
-        "hit_rate": 0.5714
+        "n": 8,
+        "hit_rate": 0.625
       },
       "<40%": {
-        "n": 2,
-        "hit_rate": 0.5
+        "n": 3,
+        "hit_rate": 0.3333
       }
     },
     "freshness_groups": {
       "ok": {
-        "n": 12,
-        "hit_rate": 0.6667
+        "n": 14,
+        "hit_rate": 0.6429
       },
       "watch": {
-        "n": 7,
-        "hit_rate": 0.7143
+        "n": 9,
+        "hit_rate": 0.5556
       }
     }
   },
@@ -186,6 +212,6 @@
     }
   ],
   "total_pnl": 0.0,
-  "generated_at": "2026-11-28T20:59:04.151195",
-  "sha256": "3c5c8691f4ca35b5da60e59a9b320a9b"
+  "generated_at": "2026-11-28T22:56:22.498729",
+  "sha256": "2a10b2cc5bca102624fd39744dac2644"
 }

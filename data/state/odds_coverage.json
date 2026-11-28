@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:58:14",
+  "generated_at": "2026-11-28T22:55:41",
   "total_matches": 2283,
   "no_kickoff_time": 0,
   "snapshots": {
@@ -7,11 +7,11 @@
     "median": 3,
     "max": 27,
     "dist": {
-      "1": 228,
-      "2": 407,
-      "3": 516,
-      "4": 406,
-      "5": 243,
+      "1": 225,
+      "2": 406,
+      "3": 520,
+      "4": 405,
+      "5": 244,
       "6": 133,
       "7": 108,
       "8": 80,
@@ -31,21 +31,21 @@
     }
   },
   "multi_snapshot": {
-    "n": 2055,
-    "ratio": 0.9001
+    "n": 2058,
+    "ratio": 0.9014
   },
-  "odds_actually_moved": 2038,
-  "odds_flat": 245,
+  "odds_actually_moved": 2041,
+  "odds_flat": 242,
   "gap_hours": {
-    "median": 3.99,
-    "mean": 4.82,
+    "median": 4.0,
+    "mean": 4.83,
     "p90": 9.59
   },
   "lead_to_kickoff_hours": {
     "median_last": 10.25,
     "p10_last": 2.59,
-    "p90_last": 15.95,
-    "median_first": 23.47
+    "p90_last": 15.94,
+    "median_first": 23.44
   },
   "closing_coverage": {
     "window_h": 2.0,

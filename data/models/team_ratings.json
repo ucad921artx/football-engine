@@ -576,13 +576,13 @@
     "last_match_date": "2026-11-18"
   },
   "帕尔梅拉斯": {
-    "elo": 1693.2,
-    "attack": 1.0335,
-    "defense": 0.9691,
-    "form": -0.4792,
+    "elo": 1699.7,
+    "attack": 1.0179,
+    "defense": 0.9246,
+    "form": -0.0354,
     "injury": 0.0,
-    "rest_days": 3,
-    "last_match_date": "2026-11-26"
+    "rest_days": 2,
+    "last_match_date": "2026-11-28"
   },
   "克鲁塞罗": {
     "elo": 1807.2,
@@ -819,13 +819,13 @@
     "last_match_date": "2026-05-18"
   },
   "国际米兰": {
-    "elo": 1958.1,
-    "attack": 1.4629,
-    "defense": 1.0289,
-    "form": 0.5926,
+    "elo": 1966.9,
+    "attack": 1.511,
+    "defense": 0.9786,
+    "form": 0.7148,
     "injury": 0.0,
     "rest_days": 3,
-    "last_match_date": "2026-11-25"
+    "last_match_date": "2026-11-28"
   },
   "皇家马德里": {
     "elo": 2015.2,
@@ -1440,13 +1440,13 @@
     "last_match_date": "2026-11-01"
   },
   "坎布尔": {
-    "elo": 1279.7,
-    "attack": 1.0478,
-    "defense": 1.4159,
-    "form": 0.0789,
+    "elo": 1280.8,
+    "attack": 1.066,
+    "defense": 1.3982,
+    "form": 0.0552,
     "injury": 0.0,
-    "rest_days": 14,
-    "last_match_date": "2026-11-23"
+    "rest_days": 5,
+    "last_match_date": "2026-11-28"
   },
   "特温特": {
     "elo": 1730.5,
@@ -1548,13 +1548,13 @@
     "last_match_date": "2026-11-26"
   },
   "里尔": {
-    "elo": 1707.1,
-    "attack": 0.8997,
-    "defense": 0.8989,
-    "form": 0.1279,
+    "elo": 1685.0,
+    "attack": 0.8972,
+    "defense": 0.9316,
+    "form": -0.2105,
     "injury": 0.0,
-    "rest_days": 2,
-    "last_match_date": "2026-11-25"
+    "rest_days": 3,
+    "last_match_date": "2026-11-28"
   },
   "梅斯": {
     "elo": 1297.5,
@@ -2691,13 +2691,13 @@
     "last_match_date": "2026-11-28"
   },
   "热那亚": {
-    "elo": 1600.9,
-    "attack": 0.9681,
-    "defense": 0.9551,
-    "form": 0.3486,
+    "elo": 1592.1,
+    "attack": 0.9237,
+    "defense": 1.0527,
+    "form": -0.056,
     "injury": 0.0,
-    "rest_days": 14,
-    "last_match_date": "2026-11-22"
+    "rest_days": 6,
+    "last_match_date": "2026-11-28"
   },
   "切塞纳": {
     "elo": 1453.4,
@@ -3726,13 +3726,13 @@
     "last_match_date": "2026-11-14"
   },
   "鹿特丹斯巴达": {
-    "elo": 1368.9,
-    "attack": 1.0168,
-    "defense": 1.3303,
-    "form": -0.2422,
+    "elo": 1367.8,
+    "attack": 1.038,
+    "defense": 1.321,
+    "form": -0.1695,
     "injury": 0.0,
-    "rest_days": 14,
-    "last_match_date": "2026-11-22"
+    "rest_days": 6,
+    "last_match_date": "2026-11-28"
   },
   "巴勒斯坦": {
     "elo": 1363.4,
@@ -9207,13 +9207,13 @@
     "last_match_date": "2026-07-27"
   },
   "拉普拉塔大学生": {
-    "elo": 1520.2,
-    "attack": 0.8388,
-    "defense": 0.8552,
-    "form": 0.0351,
+    "elo": 1513.7,
+    "attack": 0.807,
+    "defense": 0.857,
+    "form": -0.2754,
     "injury": 0.0,
-    "rest_days": 7,
-    "last_match_date": "2026-10-22"
+    "rest_days": 14,
+    "last_match_date": "2026-11-28"
   },
   "阿根廷独立": {
     "elo": 1528.2,
@@ -11970,13 +11970,13 @@
     "last_match_date": "2026-10-28"
   },
   "勒芒": {
-    "elo": 1501.6,
-    "attack": 1.0164,
-    "defense": 1.0648,
-    "form": 0.153,
+    "elo": 1523.7,
+    "attack": 1.0377,
+    "defense": 1.0462,
+    "form": 0.4071,
     "injury": 0.0,
-    "rest_days": 14,
-    "last_match_date": "2026-11-22"
+    "rest_days": 6,
+    "last_match_date": "2026-11-28"
   },
   "札幌冈萨": {
     "elo": 1502.8,

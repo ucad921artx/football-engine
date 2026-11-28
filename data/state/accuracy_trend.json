@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-11-28",
-  "total_matches": 1647,
+  "total_matches": 1654,
   "date_range": [
     "2026-07-19",
     "2026-11-28"
   ],
   "overall": {
-    "hit_rate": 0.5507,
-    "brier_final": 0.5723,
-    "brier_model": 0.6165,
+    "hit_rate": 0.5514,
+    "brier_final": 0.5724,
+    "brier_model": 0.6164,
     "brier_market": 0.568,
-    "brier_djyy": 0.6155
+    "brier_djyy": 0.6161
   },
   "daily": [
     {
@@ -1539,21 +1539,21 @@
     },
     {
       "date": "2026-11-28",
-      "n": 6,
-      "hits": 4,
-      "hit_rate": 0.6667,
-      "cum_hit_rate": 0.5507,
-      "brier_final": 0.574,
-      "brier_model": 0.5956,
-      "brier_market": 0.5172,
-      "brier_djyy": 0.5198,
+      "n": 13,
+      "hits": 9,
+      "hit_rate": 0.6923,
+      "cum_hit_rate": 0.5514,
+      "brier_final": 0.5766,
+      "brier_model": 0.5928,
+      "brier_market": 0.5488,
+      "brier_djyy": 0.5891,
       "pnl": 0.0
     }
   ],
   "rolling7": {
-    "n": 76,
-    "hit_rate": 0.5658,
-    "brier_final": 0.5642,
+    "n": 83,
+    "hit_rate": 0.5783,
+    "brier_final": 0.5646,
     "pnl": -50.0
   },
   "prev7": {
@@ -1562,7 +1562,7 @@
     "brier_final": 0.5739,
     "pnl": -50.0
   },
-  "verdict": "命中率提升 +4pt",
+  "verdict": "命中率提升 +6pt",
   "by_league": [
     {
       "layer": "西甲",
@@ -1584,21 +1584,21 @@
     },
     {
       "layer": "英超",
-      "n": 100,
-      "hit_rate": 0.48,
-      "brier_final": 0.6227
+      "n": 102,
+      "hit_rate": 0.4902,
+      "brier_final": 0.6182
+    },
+    {
+      "layer": "德甲",
+      "n": 94,
+      "hit_rate": 0.5638,
+      "brier_final": 0.5817
     },
     {
       "layer": "欧国联",
       "n": 92,
       "hit_rate": 0.663,
       "brier_final": 0.4673
-    },
-    {
-      "layer": "德甲",
-      "n": 90,
-      "hit_rate": 0.5556,
-      "brier_final": 0.5801
     },
     {
       "layer": "欧罗巴",
@@ -1656,9 +1656,9 @@
     },
     {
       "layer": "英冠",
-      "n": 52,
-      "hit_rate": 0.4808,
-      "brier_final": 0.6132
+      "n": 53,
+      "hit_rate": 0.4717,
+      "brier_final": 0.6166
     },
     {
       "layer": "芬超",
@@ -1862,27 +1862,27 @@
     },
     {
       "layer": "L1 大热(<1.5)",
-      "n": 241,
-      "hit_rate": 0.7054,
-      "brier_final": 0.4449
+      "n": 244,
+      "hit_rate": 0.7049,
+      "brier_final": 0.4466
     },
     {
       "layer": "L2 热(1.5-1.8)",
-      "n": 151,
-      "hit_rate": 0.5232,
-      "brier_final": 0.6066
+      "n": 152,
+      "hit_rate": 0.5263,
+      "brier_final": 0.606
     },
     {
       "layer": "L3 中(1.8-2.2)",
-      "n": 149,
-      "hit_rate": 0.4698,
-      "brier_final": 0.6331
+      "n": 150,
+      "hit_rate": 0.4667,
+      "brier_final": 0.6342
     },
     {
       "layer": "L4 冷(2.2-3.0)",
-      "n": 94,
-      "hit_rate": 0.4362,
-      "brier_final": 0.6543
+      "n": 96,
+      "hit_rate": 0.4479,
+      "brier_final": 0.6509
     },
     {
       "layer": "3.0+",
@@ -1894,21 +1894,21 @@
   "by_conf_tier": [
     {
       "layer": "mid",
-      "n": 784,
-      "hit_rate": 0.4821,
-      "brier_final": 0.6264
+      "n": 789,
+      "hit_rate": 0.4842,
+      "brier_final": 0.6256
     },
     {
       "layer": "high",
-      "n": 642,
-      "hit_rate": 0.676,
-      "brier_final": 0.4764
+      "n": 643,
+      "hit_rate": 0.675,
+      "brier_final": 0.4773
     },
     {
       "layer": "low",
-      "n": 221,
-      "hit_rate": 0.4299,
-      "brier_final": 0.6592
+      "n": 222,
+      "hit_rate": 0.4324,
+      "brier_final": 0.6587
     }
   ]
 }

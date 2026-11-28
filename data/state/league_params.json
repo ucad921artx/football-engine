@@ -306,7 +306,7 @@
     "draw_baseline": 0.25,
     "draw_predictions": 0,
     "draw_hits": 0,
-    "total_predictions": 52,
+    "total_predictions": 53,
     "total_hits": 25,
     "avg_overround": 0.0,
     "last_updated": "2026-11-28"
@@ -384,10 +384,10 @@
     "draw_baseline": 0.25,
     "draw_predictions": 0,
     "draw_hits": 0,
-    "total_predictions": 151,
-    "total_hits": 48,
+    "total_predictions": 153,
+    "total_hits": 50,
     "avg_overround": 0.0,
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-11-28"
   },
   "意甲": {
     "base_goals": 1.25,
@@ -436,10 +436,10 @@
     "draw_baseline": 0.25,
     "draw_predictions": 0,
     "draw_hits": 0,
-    "total_predictions": 91,
-    "total_hits": 51,
+    "total_predictions": 95,
+    "total_hits": 54,
     "avg_overround": 0.0,
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-11-28"
   },
   "意大利杯": {
     "base_goals": 1.35,

@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "n_matches": 6,
-  "hit_rate": 0.6667,
-  "hits": 4,
+  "n_matches": 13,
+  "hit_rate": 0.6923,
+  "hits": 9,
   "source_brier": {
-    "model": 0.5956,
-    "market": 0.5172,
-    "djyy": 0.5198,
-    "final": 0.574
+    "model": 0.5928,
+    "market": 0.5488,
+    "djyy": 0.5891,
+    "final": 0.5766
   },
   "by_league": {
     "日职": {
@@ -23,10 +23,10 @@
       "avg_brier": 0.518
     },
     "英冠": {
-      "n": 1,
-      "hit_rate": 1.0,
-      "wilson_lower": 0.2065,
-      "avg_brier": 0.5107
+      "n": 2,
+      "hit_rate": 0.5,
+      "wilson_lower": 0.0945,
+      "avg_brier": 0.654
     },
     "西甲": {
       "n": 1,
@@ -39,52 +39,79 @@
       "hit_rate": 1.0,
       "wilson_lower": 0.2065,
       "avg_brier": 0.3487
+    },
+    "德甲": {
+      "n": 4,
+      "hit_rate": 0.75,
+      "wilson_lower": 0.3006,
+      "avg_brier": 0.6186
+    },
+    "英超": {
+      "n": 2,
+      "hit_rate": 1.0,
+      "wilson_lower": 0.3424,
+      "avg_brier": 0.39
     }
   },
   "by_confidence_tier": {
     "low": {
+      "n": 2,
+      "hit_rate": 0.5,
+      "wilson_lower": 0.0945,
+      "avg_brier": 0.6063
+    },
+    "mid": {
+      "n": 10,
+      "hit_rate": 0.8,
+      "wilson_lower": 0.4902,
+      "avg_brier": 0.528
+    },
+    "high": {
       "n": 1,
       "hit_rate": 0.0,
       "wilson_lower": 0.0,
-      "avg_brier": 0.6558
-    },
-    "mid": {
-      "n": 5,
-      "hit_rate": 0.8,
-      "wilson_lower": 0.3755,
-      "avg_brier": 0.5576
+      "avg_brier": 1.0031
     }
   },
   "by_odds_band": {
     "L4 冷(2.2-3.0)": {
-      "n": 1,
-      "hit_rate": 0.0,
-      "wilson_lower": 0.0,
-      "avg_brier": 0.6558
+      "n": 3,
+      "hit_rate": 0.6667,
+      "wilson_lower": 0.2077,
+      "avg_brier": 0.5485
     },
     "L3 中(1.8-2.2)": {
-      "n": 3,
-      "hit_rate": 1.0,
-      "wilson_lower": 0.4385,
-      "avg_brier": 0.5187
+      "n": 4,
+      "hit_rate": 0.75,
+      "wilson_lower": 0.3006,
+      "avg_brier": 0.5884
     },
     "L1 大热(<1.5)": {
-      "n": 2,
-      "hit_rate": 0.5,
-      "wilson_lower": 0.0945,
-      "avg_brier": 0.6159
+      "n": 5,
+      "hit_rate": 0.6,
+      "wilson_lower": 0.2307,
+      "avg_brier": 0.595
+    },
+    "L2 热(1.5-1.8)": {
+      "n": 1,
+      "hit_rate": 1.0,
+      "wilson_lower": 0.2065,
+      "avg_brier": 0.5216
     }
   },
   "score_stats": {
-    "top1": 0,
-    "top3": 1,
-    "top5": 1,
-    "top8": 2,
-    "any": 2
+    "top1": 1,
+    "top3": 3,
+    "top5": 3,
+    "top8": 5,
+    "any": 5
   },
   "score_rank_hist": {
     "3": 1,
-    "7": 1
+    "7": 1,
+    "8": 1,
+    "2": 1,
+    "1": 1
   },
   "score_source_stats": {
     "djyy": {
@@ -92,43 +119,43 @@
       "hits": 0
     },
     "mc": {
-      "n": 2,
-      "hits": 1
+      "n": 5,
+      "hits": 3
     }
   },
   "market_signal_stats": {
-    "n": 6,
-    "hits": 4
+    "n": 13,
+    "hits": 7
   },
   "layered": {
-    "log_loss_final": 0.9637,
-    "rps_final": 0.253,
-    "rps_market": 0.2313,
+    "log_loss_final": 0.9714,
+    "rps_final": 0.2153,
+    "rps_market": 0.2045,
     "goal_framework": {
-      "n": 6,
-      "hits": 4
+      "n": 13,
+      "hits": 8
     },
     "prob_bands": {
       "40-50%": {
-        "n": 3,
-        "hit_rate": 1.0
+        "n": 7,
+        "hit_rate": 0.8571
       },
       "50-60%": {
-        "n": 2,
+        "n": 4,
         "hit_rate": 0.5
       },
       "<40%": {
-        "n": 1,
-        "hit_rate": 0.0
+        "n": 2,
+        "hit_rate": 0.5
       }
     },
     "freshness_groups": {
       "ok": {
-        "n": 3,
-        "hit_rate": 0.6667
+        "n": 7,
+        "hit_rate": 0.7143
       },
       "watch": {
-        "n": 3,
+        "n": 6,
         "hit_rate": 0.6667
       }
     }
@@ -138,15 +165,15 @@
       "dimension": "outcome",
       "key": "all",
       "outcome": "draw",
-      "predicted_avg": 0.2603,
-      "actual_rate": 0.0,
-      "gap": 0.2603,
-      "n": 6,
+      "predicted_avg": 0.2559,
+      "actual_rate": 0.1538,
+      "gap": 0.1021,
+      "n": 13,
       "severity": "warn",
       "suggested_action": "increase market_weight (trust market on draws)"
     }
   ],
   "total_pnl": 0.0,
-  "generated_at": "2026-11-28T16:08:08.153496",
-  "sha256": "082088ecc94f40b52defa91f65b9c552"
+  "generated_at": "2026-11-28T17:00:34.825382",
+  "sha256": "9f1a4d1f9c0c144124af734e81703b2e"
 }

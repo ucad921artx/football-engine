@@ -1,20 +1,20 @@
 {
-  "n_matches": 1646,
+  "n_matches": 1653,
   "n_days": 127,
   "single": {
-    "n": 1646,
-    "roi": -0.0821
+    "n": 1653,
+    "roi": -0.0802
   },
   "parlay_2in1": {
     "n": 126,
     "hit_rate": 0.4683,
     "roi": -0.1232,
-    "avg_odds": 2.38
+    "avg_odds": 2.39
   },
   "parlay_value_leagues": {
     "n": 0,
     "roi": 0
   },
-  "generated_at": "2026-11-28T16:10:12.780294",
+  "generated_at": "2026-11-28T17:02:20.596403",
   "verdict": "串关 ROI 为负：不建议玩串关（两场都中太难），专注单关价值区"
 }

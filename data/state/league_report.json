@@ -1,8 +1,8 @@
 {
   "n_leagues": 45,
-  "n_matches": 1675,
+  "n_matches": 1682,
   "external_added": 29,
-  "generated_at": "2026-11-28T16:10:12.412368",
+  "generated_at": "2026-11-28T17:02:20.387258",
   "leagues": [
     {
       "league": "西甲",
@@ -57,20 +57,37 @@
     },
     {
       "league": "英超",
-      "n": 100,
-      "hit_rate": 0.48,
-      "avg_odds": 1.78,
-      "roi": -0.1812,
-      "avg_confidence": 0.1979,
+      "n": 102,
+      "hit_rate": 0.4902,
+      "avg_odds": 1.785,
+      "roi": -0.1572,
+      "avg_confidence": 0.1984,
+      "verdict": "回暖解禁",
+      "recent_n": 5,
+      "recent_hits": 5,
+      "recent_hit_rate": 1.0,
+      "recent_roi": 1.086,
+      "recent10_n": 10,
+      "recent10_hits": 7,
+      "recent10_hit_rate": 0.7,
+      "recent10_roi": 0.417
+    },
+    {
+      "league": "德甲",
+      "n": 94,
+      "hit_rate": 0.5638,
+      "avg_odds": 1.649,
+      "roi": -0.0896,
+      "avg_confidence": 0.2278,
       "verdict": "回暖解禁",
       "recent_n": 5,
       "recent_hits": 3,
       "recent_hit_rate": 0.6,
-      "recent_roi": 0.268,
+      "recent_roi": 0.106,
       "recent10_n": 10,
       "recent10_hits": 6,
       "recent10_hit_rate": 0.6,
-      "recent10_roi": 0.166
+      "recent10_roi": 0.03
     },
     {
       "league": "欧国联",
@@ -88,23 +105,6 @@
       "recent10_hits": 8,
       "recent10_hit_rate": 0.8,
       "recent10_roi": 0.251
-    },
-    {
-      "league": "德甲",
-      "n": 90,
-      "hit_rate": 0.5556,
-      "avg_odds": 1.647,
-      "roi": -0.1106,
-      "avg_confidence": 0.2299,
-      "verdict": "送钱区",
-      "recent_n": 5,
-      "recent_hits": 2,
-      "recent_hit_rate": 0.4,
-      "recent_roi": -0.47,
-      "recent10_n": 10,
-      "recent10_hits": 6,
-      "recent10_hit_rate": 0.6,
-      "recent10_roi": -0.082
     },
     {
       "league": "欧罗巴",
@@ -261,20 +261,20 @@
     },
     {
       "league": "英冠",
-      "n": 52,
-      "hit_rate": 0.4808,
-      "avg_odds": 1.902,
-      "roi": -0.1208,
-      "avg_confidence": 0.1706,
+      "n": 53,
+      "hit_rate": 0.4717,
+      "avg_odds": 1.903,
+      "roi": -0.1374,
+      "avg_confidence": 0.1705,
       "verdict": "送钱区",
       "recent_n": 5,
       "recent_hits": 2,
       "recent_hit_rate": 0.4,
       "recent_roi": -0.24,
       "recent10_n": 10,
-      "recent10_hits": 5,
-      "recent10_hit_rate": 0.5,
-      "recent10_roi": -0.08
+      "recent10_hits": 4,
+      "recent10_hit_rate": 0.4,
+      "recent10_roi": -0.278
     },
     {
       "league": "芬超",

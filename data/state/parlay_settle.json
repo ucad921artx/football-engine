@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-28T16:10:12.836134+00:00",
+  "generated_at": "2026-11-28T17:02:20.625543+00:00",
   "parlay": {
     "n_tickets": 143,
-    "n_pending": 9,
-    "n_settled": 134,
+    "n_pending": 8,
+    "n_settled": 135,
     "n_won": 36,
-    "hit_rate": 0.2687,
-    "stake": 752.94,
+    "hit_rate": 0.2667,
+    "stake": 757.61,
     "stake_committed": 791.35,
-    "stake_pending": 38.41,
+    "stake_pending": 33.74,
     "return": 894.25,
-    "roi": 0.1877,
+    "roi": 0.1804,
     "avg_odds": 6.8,
     "by_type": {
       "2串1": {
-        "n": 90,
+        "n": 91,
         "won": 21,
-        "roi": 0.2882
+        "roi": 0.2779
       },
       "3串1": {
         "n": 22,
@@ -5504,7 +5504,7 @@
         "pending": true,
         "leg_results": [
           null,
-          null
+          true
         ],
         "return": 0.0,
         "legs": [
@@ -5524,7 +5524,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.82,
-            "hit": null
+            "hit": true
           }
         ]
       },
@@ -5535,11 +5535,11 @@
         "potential": 34.9,
         "total_odds": 7.47,
         "odds_source": null,
-        "note": "待赛",
+        "note": "两场全中才赢",
         "won": false,
-        "pending": true,
+        "pending": false,
         "leg_results": [
-          null,
+          true,
           false
         ],
         "return": 0.0,
@@ -5551,7 +5551,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.82,
-            "hit": null
+            "hit": true
           },
           {
             "match": "2026-11-28_周六001",
@@ -5612,7 +5612,7 @@
         "pending": true,
         "leg_results": [
           null,
-          null,
+          true,
           false
         ],
         "return": 0.0,
@@ -5633,7 +5633,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.82,
-            "hit": null
+            "hit": true
           },
           {
             "match": "2026-11-28_周六001",
@@ -5658,7 +5658,7 @@
         "pending": true,
         "leg_results": [
           null,
-          null,
+          true,
           false
         ],
         "return": 0.0,
@@ -5679,7 +5679,7 @@
             "sel": "away",
             "score": null,
             "odds": 2.82,
-            "hit": null
+            "hit": true
           },
           {
             "match": "2026-11-28_周六001",
@@ -36409,17 +36409,23 @@
       "parlay": {
         "stats": {
           "n_tickets": 5,
-          "n_pending": 5,
-          "n_settled": 0,
+          "n_pending": 4,
+          "n_settled": 1,
           "n_won": 0,
-          "hit_rate": null,
-          "stake": 0,
+          "hit_rate": 0.0,
+          "stake": 4.67,
           "stake_committed": 21.67,
-          "stake_pending": 21.67,
-          "return": 0,
-          "roi": null,
-          "avg_odds": null,
-          "by_type": {}
+          "stake_pending": 17.0,
+          "return": 0.0,
+          "roi": -1.0,
+          "avg_odds": 7.47,
+          "by_type": {
+            "2串1": {
+              "n": 1,
+              "won": 0,
+              "roi": -1.0
+            }
+          }
         },
         "tickets": [
           {
@@ -36434,7 +36440,7 @@
             "pending": true,
             "leg_results": [
               null,
-              null
+              true
             ],
             "return": 0.0,
             "legs": [
@@ -36454,7 +36460,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.82,
-                "hit": null
+                "hit": true
               }
             ]
           },
@@ -36465,11 +36471,11 @@
             "potential": 34.9,
             "total_odds": 7.47,
             "odds_source": null,
-            "note": "待赛",
+            "note": "两场全中才赢",
             "won": false,
-            "pending": true,
+            "pending": false,
             "leg_results": [
-              null,
+              true,
               false
             ],
             "return": 0.0,
@@ -36481,7 +36487,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.82,
-                "hit": null
+                "hit": true
               },
               {
                 "match": "2026-11-28_周六001",
@@ -36542,7 +36548,7 @@
             "pending": true,
             "leg_results": [
               null,
-              null,
+              true,
               false
             ],
             "return": 0.0,
@@ -36563,7 +36569,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.82,
-                "hit": null
+                "hit": true
               },
               {
                 "match": "2026-11-28_周六001",
@@ -36588,7 +36594,7 @@
             "pending": true,
             "leg_results": [
               null,
-              null,
+              true,
               false
             ],
             "return": 0.0,
@@ -36609,7 +36615,7 @@
                 "sel": "away",
                 "score": null,
                 "odds": 2.82,
-                "hit": null
+                "hit": true
               },
               {
                 "match": "2026-11-28_周六001",

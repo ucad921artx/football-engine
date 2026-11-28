@@ -14606,7 +14606,22 @@
       "best_edge": -0.4334,
       "recommended": false
     },
-    "direction_low_confidence": true
+    "direction_low_confidence": true,
+    "pnl": 0.0,
+    "actual_result": "8-1",
+    "actual_home_score": 8,
+    "actual_away_score": 1,
+    "direction_correct": true,
+    "predicted_score": "1-1",
+    "score_correct": false,
+    "score_rank": 0,
+    "score_top3_hit": false,
+    "score_top5_hit": false,
+    "score_top8_hit": false,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 0,
+    "market_signal_dir": "away",
+    "market_signal_hit": false
   },
   {
     "match_id": "2026-11-28_周六008",
@@ -24026,7 +24041,22 @@
       "best_edge": -0.3939,
       "recommended": false
     },
-    "league_forbidden": true
+    "league_forbidden": true,
+    "pnl": 0.0,
+    "actual_result": "5-0",
+    "actual_home_score": 5,
+    "actual_away_score": 0,
+    "direction_correct": true,
+    "predicted_score": "1-1",
+    "score_correct": false,
+    "score_rank": 0,
+    "score_top3_hit": false,
+    "score_top5_hit": false,
+    "score_top8_hit": false,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 0,
+    "market_signal_dir": "draw",
+    "market_signal_hit": false
   },
   {
     "match_id": "2026-11-28_周六009",
@@ -38389,7 +38419,22 @@
       "recommended": false
     },
     "prob_band_5060": true,
-    "league_forbidden": true
+    "league_forbidden": true,
+    "pnl": 0.0,
+    "actual_result": "0-0",
+    "actual_home_score": 0,
+    "actual_away_score": 0,
+    "direction_correct": false,
+    "predicted_score": "1-1",
+    "score_correct": false,
+    "score_rank": 8,
+    "score_top3_hit": false,
+    "score_top5_hit": false,
+    "score_top8_hit": true,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 8,
+    "market_signal_dir": "home",
+    "market_signal_hit": false
   },
   {
     "match_id": "2026-11-28_周六010",
@@ -52066,7 +52111,22 @@
       "best_edge": -0.3363,
       "recommended": false
     },
-    "league_forbidden": true
+    "league_forbidden": true,
+    "pnl": 0.0,
+    "actual_result": "2-1",
+    "actual_home_score": 2,
+    "actual_away_score": 1,
+    "direction_correct": true,
+    "predicted_score": "1-1",
+    "score_correct": false,
+    "score_rank": 2,
+    "score_top3_hit": true,
+    "score_top5_hit": true,
+    "score_top8_hit": true,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 2,
+    "market_signal_dir": "home",
+    "market_signal_hit": true
   },
   {
     "match_id": "2026-11-28_周六011",
@@ -64795,7 +64855,22 @@
       "recommended": false
     },
     "league_recovered": true,
-    "kelly_edge": 0.3079
+    "kelly_edge": 0.3079,
+    "pnl": 0.0,
+    "actual_result": "0-4",
+    "actual_home_score": 0,
+    "actual_away_score": 4,
+    "direction_correct": true,
+    "predicted_score": "1-1",
+    "score_correct": false,
+    "score_rank": 0,
+    "score_top3_hit": false,
+    "score_top5_hit": false,
+    "score_top8_hit": false,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 0,
+    "market_signal_dir": "away",
+    "market_signal_hit": true
   },
   {
     "match_id": "2026-11-28_周六012",
@@ -80297,7 +80372,22 @@
     },
     "prob_band_5060": true,
     "league_recovered": true,
-    "kelly_edge": -0.3411
+    "kelly_edge": -0.3411,
+    "pnl": 0.0,
+    "actual_result": "3-0",
+    "actual_home_score": 3,
+    "actual_away_score": 0,
+    "direction_correct": true,
+    "predicted_score": "1-1",
+    "score_correct": false,
+    "score_rank": 0,
+    "score_top3_hit": false,
+    "score_top5_hit": false,
+    "score_top8_hit": false,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 0,
+    "market_signal_dir": "home",
+    "market_signal_hit": true
   },
   {
     "match_id": "2026-11-28_周六013",
@@ -93000,7 +93090,22 @@
       "best_edge": -0.4158,
       "recommended": false
     },
-    "league_forbidden": true
+    "league_forbidden": true,
+    "pnl": 0.0,
+    "actual_result": "1-1",
+    "actual_home_score": 1,
+    "actual_away_score": 1,
+    "direction_correct": false,
+    "predicted_score": "1-1",
+    "score_correct": true,
+    "score_rank": 1,
+    "score_top3_hit": true,
+    "score_top5_hit": true,
+    "score_top8_hit": true,
+    "djyy_score_rank": 0,
+    "mc_score_rank": 1,
+    "market_signal_dir": "home",
+    "market_signal_hit": false
   },
   {
     "match_id": "2026-11-28_周六014",

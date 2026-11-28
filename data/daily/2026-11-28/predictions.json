@@ -6447,20 +6447,20 @@
         ],
         "bench": [
           {
-            "name": "皮克林",
-            "number": "3"
-          },
-          {
             "name": "卡尔博",
             "number": "7"
           },
           {
-            "name": "穆尔西",
-            "number": "8"
-          },
-          {
             "name": "费弗里尔",
             "number": "11"
+          },
+          {
+            "name": "皮克林",
+            "number": "3"
+          },
+          {
+            "name": "穆尔西",
+            "number": "8"
           },
           {
             "name": "德内夫",
@@ -6566,20 +6566,20 @@
         ],
         "bench": [
           {
-            "name": "爱德华兹",
-            "number": "3"
-          },
-          {
-            "name": "劳埃德-琼斯",
-            "number": "5"
-          },
-          {
             "name": "尼布斯",
             "number": "8"
           },
           {
             "name": "利伯恩",
             "number": "11"
+          },
+          {
+            "name": "爱德华兹",
+            "number": "3"
+          },
+          {
+            "name": "劳埃德-琼斯",
+            "number": "5"
           },
           {
             "name": "阿马里伊-贝尔",
@@ -12404,7 +12404,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 20:30:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:04+08:00",
     "match_no": "周六004",
     "sina_odds": {
       "initial_odds": {
@@ -12461,7 +12461,7 @@
         "overall_away": 4.87,
         "recent_home": -3.98,
         "recent_away": 5.9,
-        "span_min": 1928.8
+        "span_min": 1946.5
       }
     },
     "direction": "home",
@@ -19254,14 +19254,14 @@
         }
       },
       "dongqiudi_weather": {
-        "weather": "晴",
-        "temperature": "17°C",
+        "weather": "天晴",
+        "temperature": "16℃～17℃",
         "field": "塞维利亚奥林匹克体育场",
         "referee": "鲁伊斯-贝斯塔德",
         "weather_info": {
-          "weather": "晴",
+          "weather": "天晴",
           "weather_type": 1,
-          "temperature": "17°C",
+          "temperature": "16℃～17℃",
           "apparent_temperature": "",
           "humidity": "",
           "altitude": 2
@@ -25823,14 +25823,14 @@
       ]
     },
     "dongqiudi_weather": {
-      "weather": "晴",
-      "temperature": "17°C",
+      "weather": "天晴",
+      "temperature": "16℃～17℃",
       "field": "塞维利亚奥林匹克体育场",
       "referee": "鲁伊斯-贝斯塔德",
       "weather_info": {
-        "weather": "晴",
+        "weather": "天晴",
         "weather_type": 1,
-        "temperature": "17°C",
+        "temperature": "16℃～17℃",
         "apparent_temperature": "",
         "humidity": "",
         "altitude": 2
@@ -25863,7 +25863,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 21:00:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:04+08:00",
     "match_no": "周六005",
     "sina_odds": {
       "initial_odds": {
@@ -25920,7 +25920,7 @@
         "overall_away": -2.06,
         "recent_home": -3.29,
         "recent_away": 7.95,
-        "span_min": 629.0
+        "span_min": 646.7
       }
     },
     "direction": "home",
@@ -26117,8 +26117,8 @@
       ]
     ],
     "market_signal": {
-      "home": 0.184,
-      "draw": -0.256,
+      "home": 0.218,
+      "draw": -0.272,
       "away": -0.406
     },
     "freshness": {
@@ -26169,9 +26169,9 @@
         "under": 1.73
       },
       "current": {
-        "over": 1.91,
+        "over": 1.73,
         "line": "3.5",
-        "under": 1.91
+        "under": 2.0
       }
     },
     "ttg_odds": null,
@@ -38431,7 +38431,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 22:00:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:04+08:00",
     "match_no": "周六006",
     "sina_odds": {
       "initial_odds": {
@@ -38440,8 +38440,8 @@
         "away": 5.1
       },
       "current_odds": {
-        "home": 1.3,
-        "draw": 5.45,
+        "home": 1.28,
+        "draw": 5.5,
         "away": 6.4
       },
       "movement": {
@@ -38450,8 +38450,8 @@
         "away": "up"
       },
       "compression": {
-        "home": 1.092,
-        "draw": 0.872,
+        "home": 1.109,
+        "draw": 0.864,
         "away": 0.797
       },
       "odds_history_count": 7,
@@ -38476,19 +38476,19 @@
           "under": 1.73
         },
         "current": {
-          "over": 1.91,
+          "over": 1.73,
           "line": "3.5",
-          "under": 1.91
+          "under": 2.0
         }
       },
       "match_time": "2026-11-28 22:00:00",
       "series": {
-        "points": 6,
-        "overall_home": -7.14,
+        "points": 7,
+        "overall_home": -8.57,
         "overall_away": 23.08,
-        "recent_home": -3.7,
-        "recent_away": 14.29,
-        "span_min": 439.2
+        "recent_home": -1.54,
+        "recent_away": 0.0,
+        "span_min": 456.9
       }
     },
     "direction": "home",
@@ -38686,8 +38686,8 @@
     ],
     "market_signal": {
       "home": -0.15,
-      "draw": -0.044,
-      "away": 0.196
+      "draw": -0.028,
+      "away": 0.178
     },
     "freshness": {
       "home_days": 21,
@@ -53053,7 +53053,7 @@
     "factor_missing": [],
     "draw_alert": "balanced_draw",
     "kickoff": "2026-11-28 22:30:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:04+08:00",
     "match_no": "周六007",
     "sina_odds": {
       "initial_odds": {
@@ -53063,8 +53063,8 @@
       },
       "current_odds": {
         "home": 2.41,
-        "draw": 3.68,
-        "away": 2.35
+        "draw": 3.65,
+        "away": 2.37
       },
       "movement": {
         "home": "up",
@@ -53073,8 +53073,8 @@
       },
       "compression": {
         "home": 0.925,
-        "draw": 0.978,
-        "away": 1.098
+        "draw": 0.986,
+        "away": 1.089
       },
       "odds_history_count": 5,
       "asia": {
@@ -53105,12 +53105,12 @@
       },
       "match_time": "2026-11-28 22:30:00",
       "series": {
-        "points": 15,
+        "points": 16,
         "overall_home": 3.88,
-        "overall_away": -6.75,
-        "recent_home": 0.42,
-        "recent_away": -0.42,
-        "span_min": 2330.2
+        "overall_away": -5.95,
+        "recent_home": 0.0,
+        "recent_away": 0.85,
+        "span_min": 2347.9
       }
     },
     "direction": "home",
@@ -53143,10 +53143,10 @@
     "competition": "德甲",
     "home_team": "科隆",
     "away_team": "埃沃斯堡",
-    "home_win_prob": 0.4108,
-    "draw_prob": 0.2683,
-    "away_win_prob": 0.3209,
-    "home_xg": 1.424,
+    "home_win_prob": 0.4111,
+    "draw_prob": 0.2682,
+    "away_win_prob": 0.3207,
+    "home_xg": 1.426,
     "away_xg": 1.317,
     "lgbm_inputs": {
       "form_home": -0.12250537190082646,
@@ -53155,7 +53155,7 @@
       "league_home_win_rate": 0.43799999999999994,
       "rank_home": null,
       "rank_away": null,
-      "xg_home": 1.424,
+      "xg_home": 1.426,
       "xg_away": 1.317
     },
     "home_odds": 1.78,
@@ -53169,12 +53169,12 @@
     "handicap_home_prob": 0.0,
     "handicap_draw_prob": 0.0,
     "handicap_away_prob": 0.0,
-    "confidence": 0.1522,
+    "confidence": 0.1524,
     "wilson_trust": 0.3942,
     "model_raw": {
-      "home": 0.3862,
-      "draw": 0.2763,
-      "away": 0.3375
+      "home": 0.3866,
+      "draw": 0.2762,
+      "away": 0.3372
     },
     "market_fair": [
       0.5093,
@@ -53187,17 +53187,17 @@
       {
         "step": "factor_model",
         "after": [
-          0.3862,
-          0.2763,
-          0.3375
+          0.3866,
+          0.2762,
+          0.3372
         ]
       },
       {
         "step": "model_80_market_20",
         "after": [
-          0.4108,
-          0.2683,
-          0.3209
+          0.4111,
+          0.2682,
+          0.3207
         ]
       }
     ],
@@ -53211,7 +53211,7 @@
       [
         1,
         1,
-        0.2024
+        0.2023
       ],
       [
         2,
@@ -53226,17 +53226,17 @@
       [
         1,
         2,
-        0.1223
+        0.1224
       ],
       [
         0,
         0,
-        0.1162
+        0.116
       ],
       [
         0,
         1,
-        0.1143
+        0.1142
       ],
       [
         2,
@@ -53246,7 +53246,7 @@
       [
         2,
         2,
-        0.0867
+        0.0869
       ]
     ],
     "score_sources": "mc",
@@ -53255,42 +53255,42 @@
       [
         1,
         1,
-        0.20243413957787704
+        0.2023424256433965
       ],
       [
         2,
         1,
-        0.13218302264674164
+        0.13222376329172444
       ],
       [
         1,
         0,
-        0.12478816823293791
+        0.12482662968099861
       ],
       [
         1,
         2,
-        0.12232321676167
+        0.12236091847742332
       ],
       [
         0,
         0,
-        0.11616083808350022
+        0.11604253351826167
       ],
       [
         0,
         1,
-        0.1143121244800493
+        0.11419325011558021
       ],
       [
         2,
         0,
-        0.1010630103219843
+        0.10109415934658654
       ],
       [
         2,
         2,
-        0.08673547989523957
+        0.08691631992602866
       ]
     ],
     "market_signal": {
@@ -53307,15 +53307,15 @@
     "total_goals": [
       [
         0,
-        0.0645
+        0.0644
       ],
       [
         1,
-        0.1768
+        0.1766
       ],
       [
         2,
-        0.2423
+        0.2422
       ],
       [
         3,
@@ -53323,15 +53323,15 @@
       ],
       [
         4,
-        0.1517
+        0.1519
       ],
       [
         5,
-        0.0832
+        0.0833
       ],
       [
         6,
-        0.038
+        0.0381
       ],
       [
         7,
@@ -53355,28 +53355,28 @@
     "crs_odds": null,
     "hafu_odds": null,
     "htft": {
-      "HH": 0.1563,
+      "HH": 0.1567,
       "HD": 0.0951,
       "HA": 0.0512,
-      "DH": 0.1851,
-      "DD": 0.0922,
-      "DA": 0.1467,
+      "DH": 0.1852,
+      "DD": 0.0921,
+      "DA": 0.1465,
       "AH": 0.0582,
       "AD": 0.0873,
-      "AA": 0.1278
+      "AA": 0.1276
     },
     "htft_top3": [
       [
         "DH",
-        0.1851
+        0.1852
       ],
       [
         "HH",
-        0.1563
+        0.1567
       ],
       [
         "DA",
-        0.1467
+        0.1465
       ]
     ],
     "reverse_upset_risk": 46.0,
@@ -53392,7 +53392,7 @@
     "context": {
       "rest_days": null,
       "injuries": {
-        "home_count": 6,
+        "home_count": 5,
         "away_count": 1,
         "home_attackers": 0,
         "away_attackers": 0
@@ -57463,15 +57463,6 @@
               "person_id": 197160
             },
             {
-              "shirtnumber": "24",
-              "name": "洛乔什维利",
-              "href": "dongqiudi:///player/50211796",
-              "reason": "受伤",
-              "reason_class": "reason_injured",
-              "reason_char": "",
-              "person_id": 211796
-            },
-            {
               "shirtnumber": "17",
               "name": "卡斯特罗-蒙泰斯",
               "href": "dongqiudi:///player/50227766",
@@ -57738,7 +57729,7 @@
           "altitude": 58
         }
       },
-      "dongqiudi_lineup_source": "predicted_lineup",
+      "dongqiudi_lineup_source": "matchday",
       "motivation": {
         "available": true,
         "home_urgency": 0.377,
@@ -57797,7 +57788,7 @@
       ]
     },
     "injuries": {
-      "home_count": 6,
+      "home_count": 5,
       "away_count": 1,
       "home_attackers": 0,
       "away_attackers": 0
@@ -57806,169 +57797,243 @@
       "home": {
         "starting": [
           {
-            "name": "施瓦伯",
-            "player_id": 50136408,
-            "number": "1",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
-            "name": "索萨",
-            "player_id": 50203536,
-            "number": "3",
-            "position": "Defender",
-            "formation_position": 5
+            "name": "米凯伊-穆尔",
+            "player_id": 50800743,
+            "number": "47",
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "比尔特",
             "player_id": 50220712,
             "number": "30",
-            "position": "Attacker",
-            "formation_position": 11
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "马伊纳",
             "player_id": 50442455,
             "number": "37",
-            "position": "Attacker",
-            "formation_position": 7
-          },
-          {
-            "name": "施米德",
-            "player_id": 50466960,
-            "number": "2",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "克劳斯",
-            "player_id": 50479690,
-            "number": "5",
-            "position": "Midfielder",
-            "formation_position": 2
-          },
-          {
-            "name": "塞布隆森",
-            "player_id": 50497987,
-            "number": "28",
-            "position": "Defender",
-            "formation_position": 9
-          },
-          {
-            "name": "米凯伊-穆尔",
-            "player_id": 50800743,
-            "number": "47",
-            "position": "Attacker",
-            "formation_position": 6
-          },
-          {
-            "name": "辛普森-普西",
-            "player_id": 50806755,
-            "number": "22",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "奥孔-恩斯特勒",
-            "player_id": 50808064,
-            "number": "23",
-            "position": "Midfielder",
-            "formation_position": 8
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "赛义德-马拉",
             "player_id": 50967739,
             "number": "10",
-            "position": "Attacker",
-            "formation_position": 10
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
+            "name": "克劳斯",
+            "player_id": 50479690,
+            "number": "5",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "奥孔-恩斯特勒",
+            "player_id": 50808064,
+            "number": "23",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "塞布隆森",
+            "player_id": 50497987,
+            "number": "28",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "索萨",
+            "player_id": 50203536,
+            "number": "3",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "辛普森-普西",
+            "player_id": 50806755,
+            "number": "22",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "施米德",
+            "player_id": 50466960,
+            "number": "2",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "施瓦伯",
+            "player_id": 50136408,
+            "number": "1",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "瓦尔德施密特",
+            "number": "7"
+          },
+          {
+            "name": "约翰内松",
+            "number": "8"
+          },
+          {
+            "name": "阿赫",
+            "number": "9"
+          },
+          {
+            "name": "雷甘-赫斯基",
+            "number": "11"
+          },
+          {
+            "name": "吉迪恩-门萨",
+            "number": "14"
+          },
+          {
+            "name": "马利克-马拉",
+            "number": "19"
+          },
+          {
+            "name": "齐勒",
+            "number": "20"
+          },
+          {
+            "name": "洛乔什维利",
+            "number": "24"
+          },
+          {
+            "name": "蒂尔曼",
+            "number": "29"
+          }
+        ]
       },
       "away": {
         "starting": [
           {
-            "name": "格亚梅拉",
-            "player_id": 50167711,
-            "number": "30",
-            "position": "Defender",
-            "formation_position": 5
-          },
-          {
-            "name": "波伦巴",
-            "player_id": 50468002,
-            "number": "8",
-            "position": "Midfielder",
-            "formation_position": 6
+            "name": "克拉滕马赫",
+            "player_id": 50720849,
+            "number": "7",
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "佩特科夫",
             "player_id": 50474539,
             "number": "25",
-            "position": "Attacker",
-            "formation_position": 10
-          },
-          {
-            "name": "金特",
-            "player_id": 50500844,
-            "number": "21",
-            "position": "Defender",
-            "formation_position": 2
-          },
-          {
-            "name": "尼古拉斯-克里斯托夫",
-            "player_id": 50505911,
-            "number": "20",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
-            "name": "罗尔",
-            "player_id": 50507398,
-            "number": "31",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "卢卡斯-平克特",
-            "player_id": 50508977,
-            "number": "19",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "克拉滕马赫",
-            "player_id": 50720849,
-            "number": "7",
-            "position": "Attacker",
-            "formation_position": 8
-          },
-          {
-            "name": "凯德尔",
-            "player_id": 50778144,
-            "number": "43",
-            "position": "Midfielder",
-            "formation_position": 7
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "莫夸",
             "player_id": 50829364,
             "number": "42",
-            "position": "Attacker",
-            "formation_position": 11
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "弗朗西斯-奥涅卡",
             "player_id": 50843755,
             "number": "40",
-            "position": "Midfielder",
-            "formation_position": 9
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "波伦巴",
+            "player_id": 50468002,
+            "number": "8",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "凯德尔",
+            "player_id": 50778144,
+            "number": "43",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "格亚梅拉",
+            "player_id": 50167711,
+            "number": "30",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "罗尔",
+            "player_id": 50507398,
+            "number": "31",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "卢卡斯-平克特",
+            "player_id": 50508977,
+            "number": "19",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "金特",
+            "player_id": 50500844,
+            "number": "21",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "尼古拉斯-克里斯托夫",
+            "player_id": 50505911,
+            "number": "20",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "勒容库尔",
+            "number": "3"
+          },
+          {
+            "name": "孔戴",
+            "number": "6"
+          },
+          {
+            "name": "富特科伊",
+            "number": "9"
+          },
+          {
+            "name": "拉伊夫-阿达姆",
+            "number": "15"
+          },
+          {
+            "name": "施马尔",
+            "number": "17"
+          },
+          {
+            "name": "卢卡-西尔希",
+            "number": "26"
+          },
+          {
+            "name": "蒂姆-博斯",
+            "number": "28"
+          },
+          {
+            "name": "齐默希德",
+            "number": "29"
+          },
+          {
+            "name": "科尔-坎贝尔",
+            "number": "39"
+          }
+        ]
       }
     },
-    "dongqiudi_lineup_source": "predicted_lineup",
+    "dongqiudi_lineup_source": "matchday",
     "dongqiudi_lineup_fallback": null,
     "dongqiudi_form_analysis": {
       "sample_requested": 50,
@@ -62118,15 +62183,6 @@
             "person_id": 197160
           },
           {
-            "shirtnumber": "24",
-            "name": "洛乔什维利",
-            "href": "dongqiudi:///player/50211796",
-            "reason": "受伤",
-            "reason_class": "reason_injured",
-            "reason_char": "",
-            "person_id": 211796
-          },
-          {
             "shirtnumber": "17",
             "name": "卡斯特罗-蒙泰斯",
             "href": "dongqiudi:///player/50227766",
@@ -62334,15 +62390,6 @@
           "person_id": 197160
         },
         {
-          "shirtnumber": "24",
-          "name": "洛乔什维利",
-          "href": "dongqiudi:///player/50211796",
-          "reason": "受伤",
-          "reason_class": "reason_injured",
-          "reason_char": "",
-          "person_id": 211796
-        },
-        {
           "shirtnumber": "17",
           "name": "卡斯特罗-蒙泰斯",
           "href": "dongqiudi:///player/50227766",
@@ -62419,7 +62466,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 22:30:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六008",
     "sina_odds": {
       "initial_odds": {
@@ -62476,17 +62523,17 @@
         "overall_away": 4.12,
         "recent_home": -0.51,
         "recent_away": 0.0,
-        "span_min": 1928.8
+        "span_min": 1946.5
       }
     },
     "direction": "home",
-    "direction_prob": 0.4108,
-    "direction_margin": 0.0899,
+    "direction_prob": 0.4111,
+    "direction_margin": 0.0905,
     "market_disagreement": {
       "away": {
         "prob": 0.321,
         "odds": 3.35,
-        "ev": 0.075
+        "ev": 0.074
       }
     },
     "handicap_ev": {
@@ -62516,9 +62563,9 @@
     "competition": "德甲",
     "home_team": "汉堡",
     "away_team": "拜仁慕尼黑",
-    "home_win_prob": 0.2272,
-    "draw_prob": 0.2007,
-    "away_win_prob": 0.5721,
+    "home_win_prob": 0.2287,
+    "draw_prob": 0.2019,
+    "away_win_prob": 0.5694,
     "home_xg": 1.472,
     "away_xg": 2.237,
     "lgbm_inputs": {
@@ -62531,14 +62578,14 @@
       "xg_home": 1.472,
       "xg_away": 2.237
     },
-    "home_odds": 7.7,
-    "draw_odds": 5.9,
-    "away_odds": 1.19,
+    "home_odds": 7.25,
+    "draw_odds": 5.7,
+    "away_odds": 1.21,
     "odds_synthetic": false,
     "handicap": 2.0,
-    "handicap_home_odds": 1.85,
+    "handicap_home_odds": 1.8,
     "handicap_draw_odds": null,
-    "handicap_away_odds": 2.77,
+    "handicap_away_odds": 2.9,
     "handicap_home_prob": 0.0,
     "handicap_draw_prob": 0.0,
     "handicap_away_prob": 0.0,
@@ -62550,9 +62597,9 @@
       "away": 0.5204
     },
     "market_fair": [
-      0.092,
-      0.1292,
-      0.7788
+      0.0997,
+      0.135,
+      0.7653
     ],
     "market_fair_method": "shin",
     "market_is_synthetic": false,
@@ -62568,9 +62615,9 @@
       {
         "step": "model_80_market_20",
         "after": [
-          0.2272,
-          0.2007,
-          0.5721
+          0.2287,
+          0.2019,
+          0.5694
         ]
       }
     ],
@@ -62667,9 +62714,9 @@
       ]
     ],
     "market_signal": {
-      "home": 0.454,
-      "draw": 0.392,
-      "away": -0.128
+      "home": 0.628,
+      "draw": 0.504,
+      "away": -0.172
     },
     "freshness": {
       "home_days": 6,
@@ -62752,7 +62799,7 @@
         0.1008
       ]
     ],
-    "reverse_upset_risk": 43.0,
+    "reverse_upset_risk": 43.5,
     "reverse_direction": null,
     "reverse_compression": null,
     "same_odds_matched": 0,
@@ -63081,7 +63128,7 @@
       "home_starting_attackers": 2,
       "away_starters": 11,
       "away_starting_attackers": 1,
-      "lineup_source": "predicted_lineup",
+      "lineup_source": "matchday",
       "lineup_fallback": null,
       "rest_days": null,
       "injuries": {
@@ -69706,7 +69753,7 @@
           "altitude": 30
         }
       },
-      "dongqiudi_lineup_source": "predicted_lineup",
+      "dongqiudi_lineup_source": "matchday",
       "motivation": {
         "available": true,
         "home_urgency": 0.251,
@@ -69774,169 +69821,243 @@
       "home": {
         "starting": [
           {
-            "name": "霍伊尔-费尔南德斯",
-            "player_id": 50128933,
-            "number": "1",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
             "name": "帕森-达卡",
             "player_id": 50239720,
             "number": "27",
-            "position": "Attacker",
-            "formation_position": 11
-          },
-          {
-            "name": "马里奥-武什科维奇",
-            "player_id": 50403409,
-            "number": "44",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "奥马里",
-            "player_id": 50434414,
-            "number": "17",
-            "position": "Defender",
-            "formation_position": 2
-          },
-          {
-            "name": "卡帕尔多",
-            "player_id": 50483860,
-            "number": "24",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "戴维-沃尔费",
-            "player_id": 50495763,
-            "number": "3",
-            "position": "Defender",
-            "formation_position": 5
-          },
-          {
-            "name": "阿德林",
-            "player_id": 50528026,
-            "number": "5",
-            "position": "Midfielder",
-            "formation_position": 8
-          },
-          {
-            "name": "格伦贝克",
-            "player_id": 50558522,
-            "number": "11",
-            "position": "Midfielder",
-            "formation_position": 7
-          },
-          {
-            "name": "扎卡里亚-瓦赫迪",
-            "player_id": 50575089,
-            "number": "7",
-            "position": "Defender",
-            "formation_position": 9
-          },
-          {
-            "name": "科菲-阿莫阿科",
-            "player_id": 50744482,
-            "number": "22",
-            "position": "Midfielder",
-            "formation_position": 6
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "罗辛-莱莱西特",
             "player_id": 50989267,
             "number": "38",
-            "position": "Attacker",
-            "formation_position": 10
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
+            "name": "阿德林",
+            "player_id": 50528026,
+            "number": "5",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "格伦贝克",
+            "player_id": 50558522,
+            "number": "11",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "博尔瑙",
+            "player_id": 50249323,
+            "number": "33",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "奥马里",
+            "player_id": 50434414,
+            "number": "17",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "戴维-沃尔费",
+            "player_id": 50495763,
+            "number": "3",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "扎卡里亚-瓦赫迪",
+            "player_id": 50575089,
+            "number": "7",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "马里奥-武什科维奇",
+            "player_id": 50403409,
+            "number": "44",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "路易斯-莱姆克",
+            "player_id": 51015500,
+            "number": "37",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "霍伊尔-费尔南德斯",
+            "player_id": 50128933,
+            "number": "1",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "莫菲",
+            "number": "9"
+          },
+          {
+            "name": "菲拉伊",
+            "number": "10"
+          },
+          {
+            "name": "唐维克",
+            "number": "12"
+          },
+          {
+            "name": "巴卡里-贾塔",
+            "number": "18"
+          },
+          {
+            "name": "奥托-施坦格",
+            "number": "19"
+          },
+          {
+            "name": "法比奥-维埃拉",
+            "number": "20"
+          },
+          {
+            "name": "沙菲克-南贾",
+            "number": "43"
+          },
+          {
+            "name": "扬内斯-迪切尔斯基",
+            "number": "47"
+          },
+          {
+            "name": "贾森-比西",
+            "number": "48"
+          }
+        ]
       },
       "away": {
         "starting": [
           {
+            "name": "埃沃拉",
+            "player_id": 50986080,
+            "number": "36",
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
             "name": "基米希",
             "player_id": 50167419,
             "number": "6",
-            "position": "Midfielder",
-            "formation_position": 7
-          },
-          {
-            "name": "约纳坦-塔",
-            "player_id": 50168517,
-            "number": "4",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "莱默尔",
-            "player_id": 50202602,
-            "number": "27",
-            "position": "Defender",
-            "formation_position": 5
-          },
-          {
-            "name": "金玟哉",
-            "player_id": 50280322,
-            "number": "3",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "斯塔尼希奇",
-            "player_id": 50453336,
-            "number": "44",
-            "position": "Defender",
-            "formation_position": 2
-          },
-          {
-            "name": "乌尔比希",
-            "player_id": 50544386,
-            "number": "40",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
-            "name": "比朔夫",
-            "player_id": 50647415,
-            "number": "8",
-            "position": "Midfielder",
-            "formation_position": 9
+            "position": "中场",
+            "formation_position": 0
           },
           {
             "name": "帕夫洛维奇",
             "player_id": 50665457,
             "number": "45",
-            "position": "Midfielder",
-            "formation_position": 6
-          },
-          {
-            "name": "纳撒尼尔-布朗",
-            "player_id": 50744490,
-            "number": "11",
-            "position": "Defender",
-            "formation_position": 8
-          },
-          {
-            "name": "蒂姆-宾德",
-            "player_id": 50986186,
-            "number": "46",
-            "position": "Attacker",
-            "formation_position": 10
+            "position": "中场",
+            "formation_position": 0
           },
           {
             "name": "伦纳特-卡尔",
             "player_id": 51022499,
             "number": "42",
-            "position": "Midfielder",
-            "formation_position": 11
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "巴拉-恩迪亚耶",
+            "player_id": 51193581,
+            "number": "39",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "比朔夫",
+            "player_id": 50647415,
+            "number": "8",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "约纳坦-塔",
+            "player_id": 50168517,
+            "number": "4",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "金玟哉",
+            "player_id": 50280322,
+            "number": "3",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "博埃",
+            "player_id": 50438278,
+            "number": "23",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "斯塔尼希奇",
+            "player_id": 50453336,
+            "number": "44",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "乌尔比希",
+            "player_id": 50544386,
+            "number": "40",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "于帕梅卡诺",
+            "number": "2"
+          },
+          {
+            "name": "纳撒尼尔-布朗",
+            "number": "11"
+          },
+          {
+            "name": "路易斯-迪亚斯",
+            "number": "14"
+          },
+          {
+            "name": "伊藤洋辉",
+            "number": "21"
+          },
+          {
+            "name": "乌尔赖希",
+            "number": "26"
+          },
+          {
+            "name": "莱默尔",
+            "number": "27"
+          },
+          {
+            "name": "巴斯蒂安-阿索莫",
+            "number": "33"
+          },
+          {
+            "name": "蒂姆-宾德",
+            "number": "46"
+          },
+          {
+            "name": "迈孔-卡多佐",
+            "number": "49"
+          }
+        ]
       }
     },
-    "dongqiudi_lineup_source": "predicted_lineup",
+    "dongqiudi_lineup_source": "matchday",
     "dongqiudi_lineup_fallback": null,
     "dongqiudi_form_analysis": {
       "sample_requested": 50,
@@ -76702,7 +76823,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 22:30:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六009",
     "sina_odds": {
       "initial_odds": {
@@ -76711,9 +76832,9 @@
         "away": 1.17
       },
       "current_odds": {
-        "home": 7.5,
-        "draw": 5.6,
-        "away": 1.25
+        "home": 7.0,
+        "draw": 5.35,
+        "away": 1.28
       },
       "movement": {
         "home": "down",
@@ -76721,11 +76842,11 @@
         "away": "up"
       },
       "compression": {
-        "home": 1.227,
-        "draw": 1.196,
-        "away": 0.936
+        "home": 1.314,
+        "draw": 1.252,
+        "away": 0.914
       },
-      "odds_history_count": 4,
+      "odds_history_count": 5,
       "asia": {
         "company": "威*",
         "initial": {
@@ -76754,47 +76875,47 @@
       },
       "match_time": "2026-11-28 22:30:00",
       "series": {
-        "points": 13,
-        "overall_home": -22.68,
-        "overall_away": 6.84,
-        "recent_home": -5.06,
-        "recent_away": 1.63,
-        "span_min": 1695.8
+        "points": 14,
+        "overall_home": -27.84,
+        "overall_away": 9.4,
+        "recent_home": -6.67,
+        "recent_away": 2.4,
+        "span_min": 1713.5
       }
     },
     "direction": "away",
-    "direction_prob": 0.5721,
-    "direction_margin": 0.3449,
+    "direction_prob": 0.5694,
+    "direction_margin": 0.3406,
     "market_disagreement": {
       "home": {
-        "prob": 0.227,
-        "odds": 7.7,
-        "ev": 0.749
+        "prob": 0.229,
+        "odds": 7.25,
+        "ev": 0.658
       },
       "draw": {
-        "prob": 0.201,
-        "odds": 5.9,
-        "ev": 0.184
+        "prob": 0.202,
+        "odds": 5.7,
+        "ev": 0.151
       }
     },
     "handicap_ev": {
       "handicap": 2.0,
       "probs": {
-        "home": 0.3449,
-        "draw": 0.4876,
-        "away": 0.1674
+        "home": 0.3521,
+        "draw": 0.4879,
+        "away": 0.16
       },
       "edges": {
-        "home": -0.3619,
-        "away": -0.5362
+        "home": -0.3663,
+        "away": -0.5359
       },
       "odds": {
-        "home": 1.85,
+        "home": 1.8,
         "draw": null,
-        "away": 2.77
+        "away": 2.9
       },
       "best_sel": "home",
-      "best_edge": -0.3619,
+      "best_edge": -0.3663,
       "recommended": false
     },
     "prob_band_5060": true,
@@ -76958,7 +77079,7 @@
     "market_signal": {
       "home": 0.058,
       "draw": -0.064,
-      "away": -0.09
+      "away": -0.122
     },
     "freshness": {
       "home_days": 6,
@@ -83719,6 +83840,13 @@
       "home": {
         "starting": [
           {
+            "name": "柯尼希斯多费尔",
+            "player_id": 50472307,
+            "number": "11",
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
             "name": "贝克尔",
             "player_id": 50139898,
             "number": "23",
@@ -83726,10 +83854,10 @@
             "formation_position": 0
           },
           {
-            "name": "柯尼希斯多费尔",
-            "player_id": 50472307,
-            "number": "11",
-            "position": "前锋",
+            "name": "马特尔",
+            "player_id": 50507847,
+            "number": "5",
+            "position": "中场",
             "formation_position": 0
           },
           {
@@ -83747,20 +83875,6 @@
             "formation_position": 0
           },
           {
-            "name": "马特尔",
-            "player_id": 50507847,
-            "number": "5",
-            "position": "中场",
-            "formation_position": 0
-          },
-          {
-            "name": "西尔万-威德默",
-            "player_id": 50125342,
-            "number": "30",
-            "position": "后卫",
-            "formation_position": 0
-          },
-          {
             "name": "斯特凡-波施",
             "player_id": 50202597,
             "number": "4",
@@ -83771,6 +83885,13 @@
             "name": "卡奇",
             "player_id": 50251795,
             "number": "19",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "西尔万-威德默",
+            "player_id": 50125342,
+            "number": "30",
             "position": "后卫",
             "formation_position": 0
           },
@@ -83796,7 +83917,44 @@
             "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "施沃洛夫",
+            "number": "1"
+          },
+          {
+            "name": "李在城",
+            "number": "7"
+          },
+          {
+            "name": "内贝尔",
+            "number": "8"
+          },
+          {
+            "name": "蒂茨",
+            "number": "9"
+          },
+          {
+            "name": "伦纳德-马洛尼",
+            "number": "15"
+          },
+          {
+            "name": "霍勒巴赫",
+            "number": "17"
+          },
+          {
+            "name": "丹尼-达科斯塔",
+            "number": "21"
+          },
+          {
+            "name": "川崎飒太",
+            "number": "24"
+          },
+          {
+            "name": "拉埃尔-纳库佐拉",
+            "number": "47"
+          }
+        ]
       },
       "away": {
         "starting": [
@@ -83815,9 +83973,23 @@
             "formation_position": 0
           },
           {
+            "name": "舍费尔",
+            "player_id": 50387827,
+            "number": "13",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
             "name": "哈勃勒",
             "player_id": 50146024,
             "number": "19",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "郑优营",
+            "player_id": 50452186,
+            "number": "11",
             "position": "中场",
             "formation_position": 0
           },
@@ -83836,30 +84008,16 @@
             "formation_position": 0
           },
           {
-            "name": "舍费尔",
-            "player_id": 50387827,
-            "number": "13",
-            "position": "中场",
-            "formation_position": 0
-          },
-          {
-            "name": "郑优营",
-            "player_id": 50452186,
-            "number": "11",
-            "position": "中场",
+            "name": "科恩",
+            "player_id": 50404700,
+            "number": "17",
+            "position": "后卫",
             "formation_position": 0
           },
           {
             "name": "马尔温-弗里德里希",
             "player_id": 50167718,
             "number": "5",
-            "position": "后卫",
-            "formation_position": 0
-          },
-          {
-            "name": "科恩",
-            "player_id": 50404700,
-            "number": "17",
             "position": "后卫",
             "formation_position": 0
           },
@@ -83878,7 +84036,44 @@
             "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "凯姆莱因",
+            "number": "6"
+          },
+          {
+            "name": "汤姆-罗特",
+            "number": "15"
+          },
+          {
+            "name": "斯卡克",
+            "number": "21"
+          },
+          {
+            "name": "柳比契奇",
+            "number": "27"
+          },
+          {
+            "name": "特里梅尔",
+            "number": "28"
+          },
+          {
+            "name": "拉特",
+            "number": "29"
+          },
+          {
+            "name": "拉布",
+            "number": "31"
+          },
+          {
+            "name": "梅基-格雷",
+            "number": "32"
+          },
+          {
+            "name": "居特尔",
+            "number": "49"
+          }
+        ]
       }
     },
     "dongqiudi_lineup_source": "matchday",
@@ -90306,7 +90501,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 22:30:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六010",
     "sina_odds": {
       "initial_odds": {
@@ -90317,7 +90512,7 @@
       "current_odds": {
         "home": 1.38,
         "draw": 4.7,
-        "away": 5.6
+        "away": 5.7
       },
       "movement": {
         "home": "down",
@@ -90327,7 +90522,7 @@
       "compression": {
         "home": 1.029,
         "draw": 0.968,
-        "away": 0.955
+        "away": 0.939
       },
       "odds_history_count": 2,
       "asia": {
@@ -90358,12 +90553,12 @@
       },
       "match_time": "2026-11-28 22:30:00",
       "series": {
-        "points": 4,
+        "points": 5,
         "overall_home": -2.13,
-        "overall_away": 2.75,
+        "overall_away": 4.59,
         "recent_home": 0.0,
-        "recent_away": -1.75,
-        "span_min": 1662.7
+        "recent_away": 1.79,
+        "span_min": 1680.4
       }
     },
     "direction": "home",
@@ -90408,11 +90603,11 @@
     "competition": "英超",
     "home_team": "曼彻斯特联",
     "away_team": "布伦特福德",
-    "home_win_prob": 0.2929,
-    "draw_prob": 0.2418,
-    "away_win_prob": 0.4653,
+    "home_win_prob": 0.2927,
+    "draw_prob": 0.2417,
+    "away_win_prob": 0.4655,
     "home_xg": 1.269,
-    "away_xg": 1.887,
+    "away_xg": 1.888,
     "lgbm_inputs": {
       "form_home": -0.17897953617810758,
       "form_away": 0.2655905533596838,
@@ -90421,7 +90616,7 @@
       "rank_home": null,
       "rank_away": null,
       "xg_home": 1.269,
-      "xg_away": 1.887
+      "xg_away": 1.888
     },
     "home_odds": 2.07,
     "draw_odds": 3.42,
@@ -90434,12 +90629,12 @@
     "handicap_home_prob": 0.0,
     "handicap_draw_prob": 0.0,
     "handicap_away_prob": 0.0,
-    "confidence": 0.2305,
+    "confidence": 0.2306,
     "wilson_trust": 0.4589,
     "model_raw": {
-      "home": 0.2578,
-      "draw": 0.24,
-      "away": 0.5022
+      "home": 0.2576,
+      "draw": 0.2399,
+      "away": 0.5025
     },
     "market_fair": [
       0.4333,
@@ -90452,17 +90647,17 @@
       {
         "step": "factor_model",
         "after": [
-          0.2578,
-          0.24,
-          0.5022
+          0.2576,
+          0.2399,
+          0.5025
         ]
       },
       {
         "step": "model_80_market_20",
         "after": [
-          0.2929,
-          0.2418,
-          0.4653
+          0.2927,
+          0.2417,
+          0.4655
         ]
       }
     ],
@@ -90476,22 +90671,22 @@
       [
         1,
         1,
-        0.1903
+        0.1902
       ],
       [
         1,
         2,
-        0.1564
+        0.1565
       ],
       [
         0,
         2,
-        0.1244
+        0.1245
       ],
       [
         0,
         1,
-        0.1222
+        0.1219
       ],
       [
         2,
@@ -90501,17 +90696,17 @@
       [
         1,
         3,
-        0.0997
+        0.0999
       ],
       [
         2,
         2,
-        0.0987
+        0.0988
       ],
       [
         0,
         0,
-        0.0971
+        0.0969
       ]
     ],
     "score_sources": "mc",
@@ -90520,48 +90715,48 @@
       [
         1,
         1,
-        0.1902693310165074
+        0.19020323084940075
       ],
       [
         1,
         2,
-        0.15638575152041703
+        0.15650512419663018
       ],
       [
         0,
         2,
-        0.12441355343179843
+        0.12454403335070349
       ],
       [
         0,
         1,
-        0.12215464813205908
+        0.12193850964043773
       ],
       [
         2,
         1,
-        0.11120764552562988
+        0.11116901163800591
       ],
       [
         1,
         3,
-        0.0997393570807993
+        0.09987840889352094
       ],
       [
         2,
         2,
-        0.09869678540399653
+        0.09883619940941463
       ],
       [
         0,
         0,
-        0.09713292788879235
+        0.0969254820218864
       ]
     ],
     "market_signal": {
-      "home": -0.162,
-      "draw": -0.052,
-      "away": 0.276
+      "home": -0.112,
+      "draw": -0.104,
+      "away": 0.242
     },
     "freshness": {
       "home_days": 3,
@@ -90576,7 +90771,7 @@
       ],
       [
         1,
-        0.1344
+        0.1343
       ],
       [
         2,
@@ -90592,7 +90787,7 @@
       ],
       [
         5,
-        0.1111
+        0.1112
       ],
       [
         6,
@@ -90623,17 +90818,17 @@
       "HH": 0.0857,
       "HD": 0.0919,
       "HA": 0.0495,
-      "DH": 0.1144,
+      "DH": 0.1143,
       "DD": 0.0737,
       "DA": 0.1966,
       "AH": 0.0563,
       "AD": 0.0845,
-      "AA": 0.2474
+      "AA": 0.2475
     },
     "htft_top3": [
       [
         "AA",
-        0.2474
+        0.2475
       ],
       [
         "DA",
@@ -90641,7 +90836,7 @@
       ],
       [
         "DH",
-        0.1144
+        0.1143
       ]
     ],
     "reverse_upset_risk": 53.1,
@@ -90982,15 +91177,15 @@
       "coach_away": "基思·安德鲁斯",
       "formation_away": "4-2-3-1",
       "home_starters": 11,
-      "home_starting_attackers": 4,
+      "home_starting_attackers": 3,
       "away_starters": 11,
       "away_starting_attackers": 3,
-      "lineup_source": "predicted_lineup",
+      "lineup_source": "matchday",
       "lineup_fallback": null,
       "rest_days": null,
       "injuries": {
-        "home_count": 6,
-        "away_count": 6,
+        "home_count": 3,
+        "away_count": 5,
         "home_attackers": 0,
         "away_attackers": 0
       },
@@ -96511,33 +96706,6 @@
               "reason_class": "reason_injured",
               "reason_char": "",
               "person_id": 738445
-            },
-            {
-              "shirtnumber": "8",
-              "name": "布鲁诺-费尔南德斯",
-              "href": "dongqiudi:///player/50177118",
-              "reason": "待定",
-              "reason_class": "reason_doubtful",
-              "reason_char": "",
-              "person_id": 177118
-            },
-            {
-              "shirtnumber": "16",
-              "name": "阿马德-迪亚洛",
-              "href": "dongqiudi:///player/50528050",
-              "reason": "待定",
-              "reason_class": "reason_doubtful",
-              "reason_char": "",
-              "person_id": 528050
-            },
-            {
-              "shirtnumber": "15",
-              "name": "约罗",
-              "href": "dongqiudi:///player/50682096",
-              "reason": "停赛",
-              "reason_class": "reason_suspended",
-              "reason_char": "",
-              "person_id": 682096
             }
           ],
           "away": [
@@ -96549,15 +96717,6 @@
               "reason_class": "reason_injured",
               "reason_char": "",
               "person_id": 220582
-            },
-            {
-              "shirtnumber": "10",
-              "name": "达席尔瓦",
-              "href": "dongqiudi:///player/50226733",
-              "reason": "受伤",
-              "reason_class": "reason_injured",
-              "reason_char": "",
-              "person_id": 226733
             },
             {
               "shirtnumber": "2",
@@ -96843,7 +97002,7 @@
           "altitude": 18
         }
       },
-      "dongqiudi_lineup_source": "predicted_lineup",
+      "dongqiudi_lineup_source": "matchday",
       "motivation": {
         "available": true,
         "home_urgency": 0.374,
@@ -96901,8 +97060,8 @@
       ]
     },
     "injuries": {
-      "home_count": 6,
-      "away_count": 6,
+      "home_count": 3,
+      "away_count": 5,
       "home_attackers": 0,
       "away_attackers": 0
     },
@@ -96910,84 +97069,121 @@
       "home": {
         "starting": [
           {
-            "name": "马奎尔",
-            "player_id": 50117230,
-            "number": "5",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "蒂勒曼斯",
-            "player_id": 50190378,
-            "number": "18",
-            "position": "Midfielder",
-            "formation_position": 7
-          },
-          {
-            "name": "达洛特",
-            "player_id": 50236159,
-            "number": "2",
-            "position": "Defender",
-            "formation_position": 5
-          },
-          {
-            "name": "利桑德罗-马丁内斯",
-            "player_id": 50389829,
-            "number": "6",
-            "position": "Defender",
-            "formation_position": 2
-          },
-          {
-            "name": "库尼亚",
-            "player_id": 50405929,
-            "number": "10",
-            "position": "Attacker",
-            "formation_position": 9
-          },
-          {
-            "name": "姆伯莫",
-            "player_id": 50439360,
-            "number": "19",
-            "position": "Attacker",
-            "formation_position": 10
-          },
-          {
-            "name": "齐尔克泽",
-            "player_id": 50453341,
-            "number": "11",
-            "position": "Attacker",
-            "formation_position": 11
-          },
-          {
-            "name": "拉门斯",
-            "player_id": 50468953,
-            "number": "1",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
-            "name": "梅努",
-            "player_id": 50665334,
-            "number": "37",
-            "position": "Midfielder",
-            "formation_position": 6
-          },
-          {
-            "name": "约罗",
-            "player_id": 50682096,
-            "number": "15",
-            "position": "Defender",
-            "formation_position": 4
+            "name": "阿马德-迪亚洛",
+            "player_id": 50528050,
+            "number": "16",
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "多古",
             "player_id": 50791448,
             "number": "13",
-            "position": "Attacker",
-            "formation_position": 8
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
+            "name": "齐尔克泽",
+            "player_id": 50453341,
+            "number": "11",
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
+            "name": "蒂勒曼斯",
+            "player_id": 50190378,
+            "number": "18",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "布鲁诺-费尔南德斯",
+            "player_id": 50177118,
+            "number": "8",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "梅努",
+            "player_id": 50665334,
+            "number": "37",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "马奎尔",
+            "player_id": 50117230,
+            "number": "5",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "达洛特",
+            "player_id": 50236159,
+            "number": "2",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "约罗",
+            "player_id": 50682096,
+            "number": "15",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "利桑德罗-马丁内斯",
+            "player_id": 50389829,
+            "number": "6",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "拉门斯",
+            "player_id": 50468953,
+            "number": "1",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "马兹拉维",
+            "number": "3"
+          },
+          {
+            "name": "德利赫特",
+            "number": "4"
+          },
+          {
+            "name": "芒特",
+            "number": "7"
+          },
+          {
+            "name": "库尼亚",
+            "number": "10"
+          },
+          {
+            "name": "达洛",
+            "number": "12"
+          },
+          {
+            "name": "安德雷-桑托斯",
+            "number": "17"
+          },
+          {
+            "name": "姆伯莫",
+            "number": "19"
+          },
+          {
+            "name": "卢克-肖",
+            "number": "23"
+          },
+          {
+            "name": "谢伊-莱西",
+            "number": "31"
+          }
+        ]
       },
       "away": {
         "starting": [
@@ -96995,84 +97191,121 @@
             "name": "威尔逊",
             "player_id": 50062214,
             "number": "13",
-            "position": "Attacker",
-            "formation_position": 11
-          },
-          {
-            "name": "阿耶",
-            "player_id": 50217670,
-            "number": "20",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "凯莱赫",
-            "player_id": 50226458,
-            "number": "1",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
-            "name": "雅内尔特",
-            "player_id": 50236258,
-            "number": "27",
-            "position": "Midfielder",
-            "formation_position": 6
-          },
-          {
-            "name": "达姆斯高",
-            "player_id": 50432044,
-            "number": "24",
-            "position": "Midfielder",
-            "formation_position": 9
-          },
-          {
-            "name": "范登贝尔赫",
-            "player_id": 50437561,
-            "number": "4",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "刘易斯-波特",
-            "player_id": 50482717,
-            "number": "23",
-            "position": "Defender",
-            "formation_position": 2
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "杰登-安东尼",
             "player_id": 50550705,
             "number": "19",
-            "position": "Attacker",
-            "formation_position": 8
-          },
-          {
-            "name": "亚尔莫柳克",
-            "player_id": 50623879,
-            "number": "6",
-            "position": "Midfielder",
-            "formation_position": 7
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "丹戈-瓦塔拉",
             "player_id": 50653463,
             "number": "11",
-            "position": "Attacker",
-            "formation_position": 10
+            "position": "前锋",
+            "formation_position": 0
+          },
+          {
+            "name": "马马杜-桑加雷",
+            "player_id": 50570480,
+            "number": "18",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "达姆斯高",
+            "player_id": 50432044,
+            "number": "24",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "雅内尔特",
+            "player_id": 50236258,
+            "number": "27",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "范登贝尔赫",
+            "player_id": 50437561,
+            "number": "4",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "刘易斯-波特",
+            "player_id": 50482717,
+            "number": "23",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "阿耶",
+            "player_id": 50217670,
+            "number": "20",
+            "position": "后卫",
+            "formation_position": 0
           },
           {
             "name": "卡约德",
             "player_id": 50660171,
             "number": "33",
-            "position": "Defender",
-            "formation_position": 5
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "凯莱赫",
+            "player_id": 50226458,
+            "number": "1",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "name": "沙德",
+            "number": "7"
+          },
+          {
+            "name": "马蒂亚斯-延森",
+            "number": "8"
+          },
+          {
+            "name": "达席尔瓦",
+            "number": "10"
+          },
+          {
+            "name": "瓦尔迪马尔松",
+            "number": "12"
+          },
+          {
+            "name": "法比奥-卡瓦略",
+            "number": "14"
+          },
+          {
+            "name": "哈吉-迪乌夫",
+            "number": "25"
+          },
+          {
+            "name": "古斯塔沃-努内斯",
+            "number": "39"
+          },
+          {
+            "name": "扬尼克-舒斯特",
+            "number": "44"
+          },
+          {
+            "name": "本杰明-弗雷德里克",
+            "number": "48"
+          }
+        ]
       }
     },
-    "dongqiudi_lineup_source": "predicted_lineup",
+    "dongqiudi_lineup_source": "matchday",
     "dongqiudi_lineup_fallback": null,
     "dongqiudi_form_analysis": {
       "sample_requested": 50,
@@ -102676,33 +102909,6 @@
             "reason_class": "reason_injured",
             "reason_char": "",
             "person_id": 738445
-          },
-          {
-            "shirtnumber": "8",
-            "name": "布鲁诺-费尔南德斯",
-            "href": "dongqiudi:///player/50177118",
-            "reason": "待定",
-            "reason_class": "reason_doubtful",
-            "reason_char": "",
-            "person_id": 177118
-          },
-          {
-            "shirtnumber": "16",
-            "name": "阿马德-迪亚洛",
-            "href": "dongqiudi:///player/50528050",
-            "reason": "待定",
-            "reason_class": "reason_doubtful",
-            "reason_char": "",
-            "person_id": 528050
-          },
-          {
-            "shirtnumber": "15",
-            "name": "约罗",
-            "href": "dongqiudi:///player/50682096",
-            "reason": "停赛",
-            "reason_class": "reason_suspended",
-            "reason_char": "",
-            "person_id": 682096
           }
         ],
         "away": [
@@ -102714,15 +102920,6 @@
             "reason_class": "reason_injured",
             "reason_char": "",
             "person_id": 220582
-          },
-          {
-            "shirtnumber": "10",
-            "name": "达席尔瓦",
-            "href": "dongqiudi:///player/50226733",
-            "reason": "受伤",
-            "reason_class": "reason_injured",
-            "reason_char": "",
-            "person_id": 226733
           },
           {
             "shirtnumber": "2",
@@ -102953,33 +103150,6 @@
           "reason_class": "reason_injured",
           "reason_char": "",
           "person_id": 738445
-        },
-        {
-          "shirtnumber": "8",
-          "name": "布鲁诺-费尔南德斯",
-          "href": "dongqiudi:///player/50177118",
-          "reason": "待定",
-          "reason_class": "reason_doubtful",
-          "reason_char": "",
-          "person_id": 177118
-        },
-        {
-          "shirtnumber": "16",
-          "name": "阿马德-迪亚洛",
-          "href": "dongqiudi:///player/50528050",
-          "reason": "待定",
-          "reason_class": "reason_doubtful",
-          "reason_char": "",
-          "person_id": 528050
-        },
-        {
-          "shirtnumber": "15",
-          "name": "约罗",
-          "href": "dongqiudi:///player/50682096",
-          "reason": "停赛",
-          "reason_class": "reason_suspended",
-          "reason_char": "",
-          "person_id": 682096
         }
       ],
       "away": [
@@ -102991,15 +103161,6 @@
           "reason_class": "reason_injured",
           "reason_char": "",
           "person_id": 220582
-        },
-        {
-          "shirtnumber": "10",
-          "name": "达席尔瓦",
-          "href": "dongqiudi:///player/50226733",
-          "reason": "受伤",
-          "reason_class": "reason_injured",
-          "reason_char": "",
-          "person_id": 226733
         },
         {
           "shirtnumber": "2",
@@ -103080,7 +103241,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 23:00:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六011",
     "sina_odds": {
       "initial_odds": {
@@ -103089,9 +103250,9 @@
         "away": 2.88
       },
       "current_odds": {
-        "home": 2.21,
-        "draw": 3.78,
-        "away": 2.53
+        "home": 2.15,
+        "draw": 3.88,
+        "away": 2.57
       },
       "movement": {
         "home": "up",
@@ -103099,9 +103260,9 @@
         "away": "down"
       },
       "compression": {
-        "home": 0.919,
-        "draw": 0.974,
-        "away": 1.138
+        "home": 0.944,
+        "draw": 0.948,
+        "away": 1.121
       },
       "odds_history_count": 5,
       "asia": {
@@ -103132,17 +103293,17 @@
       },
       "match_time": "2026-11-28 23:00:00",
       "series": {
-        "points": 25,
-        "overall_home": 6.25,
-        "overall_away": -7.33,
-        "recent_home": 0.45,
-        "recent_away": 0.0,
-        "span_min": 2330.2
+        "points": 26,
+        "overall_home": 3.37,
+        "overall_away": -5.86,
+        "recent_home": -2.71,
+        "recent_away": 1.58,
+        "span_min": 2347.9
       }
     },
     "direction": "away",
-    "direction_prob": 0.4653,
-    "direction_margin": 0.1724,
+    "direction_prob": 0.4655,
+    "direction_margin": 0.1728,
     "handicap_ev": {
       "handicap": -1.0,
       "probs": {
@@ -103164,18 +103325,18 @@
       "recommended": false
     },
     "league_recovered": true,
-    "kelly_edge": 0.2796
+    "kelly_edge": 0.2801
   },
   {
     "match_id": "2026-11-28_周六012",
     "competition": "英超",
     "home_team": "利兹联",
     "away_team": "考文垂",
-    "home_win_prob": 0.5159,
-    "draw_prob": 0.2446,
-    "away_win_prob": 0.2395,
+    "home_win_prob": 0.5166,
+    "draw_prob": 0.2448,
+    "away_win_prob": 0.2387,
     "home_xg": 1.621,
-    "away_xg": 1.177,
+    "away_xg": 1.173,
     "lgbm_inputs": {
       "form_home": 0.28805727272727266,
       "form_away": 0.049246191222570505,
@@ -103184,7 +103345,7 @@
       "rank_home": null,
       "rank_away": null,
       "xg_home": 1.621,
-      "xg_away": 1.177
+      "xg_away": 1.173
     },
     "home_odds": 1.29,
     "draw_odds": 4.62,
@@ -103197,12 +103358,12 @@
     "handicap_home_prob": 0.0,
     "handicap_draw_prob": 0.0,
     "handicap_away_prob": 0.0,
-    "confidence": 0.2138,
+    "confidence": 0.2142,
     "wilson_trust": 0.4589,
     "model_raw": {
-      "home": 0.466,
-      "draw": 0.2621,
-      "away": 0.2719
+      "home": 0.4668,
+      "draw": 0.2623,
+      "away": 0.2709
     },
     "market_fair": [
       0.7157,
@@ -103215,17 +103376,17 @@
       {
         "step": "factor_model",
         "after": [
-          0.466,
-          0.2621,
-          0.2719
+          0.4668,
+          0.2623,
+          0.2709
         ]
       },
       {
         "step": "model_80_market_20",
         "after": [
-          0.5159,
-          0.2446,
-          0.2395
+          0.5166,
+          0.2448,
+          0.2387
         ]
       }
     ],
@@ -103239,32 +103400,32 @@
       [
         1,
         1,
-        0.1949
+        0.1948
       ],
       [
         2,
         1,
-        0.1434
+        0.1433
       ],
       [
         1,
         0,
-        0.137
+        0.1373
       ],
       [
         2,
         0,
-        0.125
+        0.1252
       ],
       [
         0,
         0,
-        0.112
+        0.1123
       ],
       [
         1,
         2,
-        0.1061
+        0.1056
       ],
       [
         0,
@@ -103274,7 +103435,7 @@
       [
         2,
         2,
-        0.0835
+        0.0833
       ]
     ],
     "score_sources": "mc",
@@ -103283,48 +103444,48 @@
       [
         1,
         1,
-        0.19490067261066793
+        0.19484375
       ],
       [
         2,
         1,
-        0.14343813546066012
+        0.14328125
       ],
       [
         1,
         0,
-        0.1370248709526044
+        0.13734375000000001
       ],
       [
         2,
         0,
-        0.1249804473643047
+        0.12515625
       ],
       [
         0,
         0,
-        0.111997497262631
+        0.11234375
       ],
       [
         1,
         2,
-        0.10605349601126232
+        0.10562499999999998
       ],
       [
         0,
         1,
-        0.0980760206475833
+        0.09812499999999999
       ],
       [
         2,
         2,
-        0.08352885969028626
+        0.08328125
       ]
     ],
     "market_signal": {
-      "home": 0.028,
-      "draw": -0.046,
-      "away": -0.12
+      "home": 0.072,
+      "draw": -0.068,
+      "away": -0.214
     },
     "freshness": {
       "home_days": 7,
@@ -103335,35 +103496,35 @@
     "total_goals": [
       [
         0,
-        0.0609
+        0.0612
       ],
       [
         1,
-        0.1705
+        0.1709
       ],
       [
         2,
-        0.2385
+        0.2388
       ],
       [
         3,
-        0.2225
+        0.2224
       ],
       [
         4,
-        0.1556
+        0.1553
       ],
       [
         5,
-        0.0871
+        0.0868
       ],
       [
         6,
-        0.0406
+        0.0404
       ],
       [
         7,
-        0.0243
+        0.0242
       ]
     ],
     "over_under_lines": {
@@ -103383,28 +103544,28 @@
     "crs_odds": null,
     "hafu_odds": null,
     "htft": {
-      "HH": 0.2102,
-      "HD": 0.0925,
+      "HH": 0.2108,
+      "HD": 0.0924,
       "HA": 0.0498,
-      "DH": 0.2147,
-      "DD": 0.0871,
-      "DA": 0.1141,
+      "DH": 0.2153,
+      "DD": 0.0872,
+      "DA": 0.1138,
       "AH": 0.0558,
-      "AD": 0.0838,
-      "AA": 0.092
+      "AD": 0.0836,
+      "AA": 0.0915
     },
     "htft_top3": [
       [
         "DH",
-        0.2147
+        0.2153
       ],
       [
         "HH",
-        0.2102
+        0.2108
       ],
       [
         "DA",
-        0.1141
+        0.1138
       ]
     ],
     "reverse_upset_risk": 30.0,
@@ -103729,8 +103890,8 @@
       "home_starters": 11,
       "home_starting_attackers": 2,
       "away_starters": 11,
-      "away_starting_attackers": 3,
-      "lineup_source": "predicted_lineup",
+      "away_starting_attackers": 2,
+      "lineup_source": "matchday",
       "lineup_fallback": null,
       "rest_days": null,
       "injuries": {
@@ -110947,19 +111108,19 @@
       },
       "dongqiudi_weather": {
         "weather": "多云有雨",
-        "temperature": "6°C",
+        "temperature": "5°C",
         "field": "埃兰路球场",
         "referee": "保罗-蒂尔尼",
         "weather_info": {
           "weather": "多云有雨",
           "weather_type": 4,
-          "temperature": "6°C",
+          "temperature": "5°C",
           "apparent_temperature": "",
           "humidity": "",
           "altitude": 43
         }
       },
-      "dongqiudi_lineup_source": "predicted_lineup",
+      "dongqiudi_lineup_source": "matchday",
       "motivation": {
         "available": true,
         "home_urgency": 0.062,
@@ -111026,81 +111187,81 @@
       "home": {
         "starting": [
           {
-            "name": "尼科-埃尔维迪",
-            "player_id": 50175035,
-            "number": "30",
-            "position": "Defender",
-            "formation_position": 3
+            "name": "奥卡福尔",
+            "player_id": 50271138,
+            "number": "19",
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "卡尔弗特-勒温",
             "player_id": 50208585,
             "number": "9",
-            "position": "Attacker",
-            "formation_position": 11
-          },
-          {
-            "name": "詹姆斯-贾斯廷",
-            "player_id": 50254139,
-            "number": "24",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "古德蒙松",
-            "player_id": 50257633,
-            "number": "3",
-            "position": "Defender",
-            "formation_position": 5
-          },
-          {
-            "name": "阿姆帕杜",
-            "player_id": 50258906,
-            "number": "4",
-            "position": "Midfielder",
-            "formation_position": 7
-          },
-          {
-            "name": "博格尔",
-            "player_id": 50267450,
-            "number": "2",
-            "position": "Defender",
-            "formation_position": 8
-          },
-          {
-            "name": "奥卡福尔",
-            "player_id": 50271138,
-            "number": "19",
-            "position": "Attacker",
-            "formation_position": 9
-          },
-          {
-            "name": "肖恩-朗斯塔夫",
-            "player_id": 50279546,
-            "number": "8",
-            "position": "Midfielder",
-            "formation_position": 10
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "田中碧",
             "player_id": 50284309,
             "number": "22",
-            "position": "Midfielder",
-            "formation_position": 6
+            "position": "中场",
+            "formation_position": 0
           },
           {
-            "name": "特拉福德",
-            "player_id": 50469448,
-            "number": "1",
-            "position": "Goalkeeper",
-            "formation_position": 1
+            "name": "阿姆帕杜",
+            "player_id": 50258906,
+            "number": "4",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "肖恩-朗斯塔夫",
+            "player_id": 50279546,
+            "number": "8",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "古德蒙松",
+            "player_id": 50257633,
+            "number": "3",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "博格尔",
+            "player_id": 50267450,
+            "number": "2",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "尼科-埃尔维迪",
+            "player_id": 50175035,
+            "number": "30",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "詹姆斯-贾斯廷",
+            "player_id": 50254139,
+            "number": "24",
+            "position": "后卫",
+            "formation_position": 0
           },
           {
             "name": "穆哈雷莫维奇",
             "player_id": 50631209,
             "number": "5",
-            "position": "Defender",
-            "formation_position": 2
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "特拉福德",
+            "player_id": 50469448,
+            "number": "1",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
         "bench": []
@@ -111108,87 +111269,87 @@
       "away": {
         "starting": [
           {
-            "name": "格里姆斯",
-            "player_id": 50197740,
-            "number": "6",
-            "position": "Midfielder",
-            "formation_position": 6
-          },
-          {
-            "name": "平诺克",
-            "player_id": 50253915,
-            "number": "2",
-            "position": "Defender",
-            "formation_position": 3
-          },
-          {
-            "name": "托尔普",
-            "player_id": 50393378,
-            "number": "29",
-            "position": "Midfielder",
-            "formation_position": 7
-          },
-          {
-            "name": "格博霍",
-            "player_id": 50447844,
-            "number": "34",
-            "position": "Attacker",
-            "formation_position": 8
-          },
-          {
-            "name": "范埃韦克",
-            "player_id": 50452229,
-            "number": "27",
-            "position": "Defender",
-            "formation_position": 5
+            "name": "西迪基-谢里夫",
+            "player_id": 50784764,
+            "number": "49",
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "坂元达裕",
             "player_id": 50488867,
             "number": "7",
-            "position": "Attacker",
-            "formation_position": 10
+            "position": "前锋",
+            "formation_position": 0
           },
           {
             "name": "鲁多尼",
             "player_id": 50494223,
             "number": "5",
-            "position": "Midfielder",
-            "formation_position": 9
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "阿梅尔",
+            "player_id": 50271863,
+            "number": "38",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "奥涅卡",
+            "player_id": 50397919,
+            "number": "16",
+            "position": "中场",
+            "formation_position": 0
+          },
+          {
+            "name": "平诺克",
+            "player_id": 50253915,
+            "number": "2",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "范埃韦克",
+            "player_id": 50452229,
+            "number": "27",
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "杰伊-达席尔瓦",
+            "player_id": 50211314,
+            "number": "3",
+            "position": "后卫",
+            "formation_position": 0
           },
           {
             "name": "博比-托马斯",
             "player_id": 50560207,
             "number": "4",
-            "position": "Defender",
-            "formation_position": 4
-          },
-          {
-            "name": "拉什沃思",
-            "player_id": 50570719,
-            "number": "19",
-            "position": "Goalkeeper",
-            "formation_position": 1
-          },
-          {
-            "name": "西迪基-谢里夫",
-            "player_id": 50784764,
-            "number": "49",
-            "position": "Attacker",
-            "formation_position": 11
+            "position": "后卫",
+            "formation_position": 0
           },
           {
             "name": "姆富尼",
             "player_id": 50855985,
             "number": "12",
-            "position": "Defender",
-            "formation_position": 2
+            "position": "后卫",
+            "formation_position": 0
+          },
+          {
+            "name": "拉什沃思",
+            "player_id": 50570719,
+            "number": "19",
+            "position": "门将",
+            "formation_position": 0
           }
         ],
         "bench": []
       }
     },
-    "dongqiudi_lineup_source": "predicted_lineup",
+    "dongqiudi_lineup_source": "matchday",
     "dongqiudi_lineup_fallback": null,
     "dongqiudi_form_analysis": {
       "sample_requested": 50,
@@ -118483,13 +118644,13 @@
     },
     "dongqiudi_weather": {
       "weather": "多云有雨",
-      "temperature": "6°C",
+      "temperature": "5°C",
       "field": "埃兰路球场",
       "referee": "保罗-蒂尔尼",
       "weather_info": {
         "weather": "多云有雨",
         "weather_type": 4,
-        "temperature": "6°C",
+        "temperature": "5°C",
         "apparent_temperature": "",
         "humidity": "",
         "altitude": 43
@@ -118522,7 +118683,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 23:00:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六012",
     "sina_odds": {
       "initial_odds": {
@@ -118531,9 +118692,9 @@
         "away": 5.45
       },
       "current_odds": {
-        "home": 1.41,
-        "draw": 4.4,
-        "away": 5.8
+        "home": 1.38,
+        "draw": 4.45,
+        "away": 6.1
       },
       "movement": {
         "home": "down",
@@ -118541,9 +118702,9 @@
         "away": "up"
       },
       "compression": {
-        "home": 1.014,
-        "draw": 0.977,
-        "away": 0.94
+        "home": 1.036,
+        "draw": 0.966,
+        "away": 0.893
       },
       "odds_history_count": 5,
       "asia": {
@@ -118574,39 +118735,39 @@
       },
       "match_time": "2026-11-28 23:00:00",
       "series": {
-        "points": 5,
-        "overall_home": 2.17,
-        "overall_away": -1.69,
-        "recent_home": 0.71,
-        "recent_away": 0.0,
-        "span_min": 439.2
+        "points": 6,
+        "overall_home": 0.0,
+        "overall_away": 3.39,
+        "recent_home": -2.13,
+        "recent_away": 5.17,
+        "span_min": 456.9
       }
     },
     "direction": "home",
-    "direction_prob": 0.5159,
-    "direction_margin": 0.2713,
+    "direction_prob": 0.5166,
+    "direction_margin": 0.2718,
     "market_disagreement": {
       "draw": {
         "prob": 0.245,
         "odds": 4.62,
-        "ev": 0.13
+        "ev": 0.131
       },
       "away": {
         "prob": 0.239,
         "odds": 6.75,
-        "ev": 0.617
+        "ev": 0.611
       }
     },
     "handicap_ev": {
       "handicap": -1.0,
       "probs": {
-        "home": 0.251,
+        "home": 0.2511,
         "draw": 0.5098,
-        "away": 0.2392
+        "away": 0.2391
       },
       "edges": {
         "home": -0.4954,
-        "away": -0.328
+        "away": -0.3281
       },
       "odds": {
         "home": 2.01,
@@ -118614,12 +118775,12 @@
         "away": 2.81
       },
       "best_sel": "away",
-      "best_edge": -0.328,
+      "best_edge": -0.3281,
       "recommended": false
     },
     "prob_band_5060": true,
     "league_recovered": true,
-    "kelly_edge": -0.3345
+    "kelly_edge": -0.3336
   },
   {
     "match_id": "2026-11-28_周六013",
@@ -131192,7 +131353,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 23:00:00",
-    "as_of": "2026-11-28T21:41:35+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六013",
     "sina_odds": {
       "initial_odds": {
@@ -131249,7 +131410,7 @@
         "overall_away": 0.97,
         "recent_home": 3.14,
         "recent_away": -3.72,
-        "span_min": 552.9
+        "span_min": 570.6
       }
     },
     "direction": "home",
@@ -142992,7 +143153,7 @@
     "factor_missing": [],
     "draw_alert": "balanced_draw",
     "kickoff": "2026-11-28 23:30:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六014",
     "sina_odds": {
       "initial_odds": {
@@ -143049,7 +143210,7 @@
         "overall_away": 17.12,
         "recent_home": -3.64,
         "recent_away": 3.59,
-        "span_min": 2723.8
+        "span_min": 2741.5
       }
     },
     "direction": "away",
@@ -155547,7 +155708,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 01:00:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六015",
     "sina_odds": {
       "initial_odds": {
@@ -155579,9 +155740,9 @@
           "away": 1.7
         },
         "current": {
-          "home": 1.91,
+          "home": 1.85,
           "handicap": "+0/0.5",
-          "away": 1.8
+          "away": 1.85
         }
       },
       "totals": {
@@ -155604,7 +155765,7 @@
         "overall_away": 3.86,
         "recent_home": -2.73,
         "recent_away": 2.87,
-        "span_min": 2723.8
+        "span_min": 2741.5
       }
     },
     "direction": "away",
@@ -167638,7 +167799,7 @@
     ],
     "draw_alert": null,
     "kickoff": "2026-11-29 01:00:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六016",
     "sina_odds": {
       "initial_odds": {
@@ -167695,7 +167856,7 @@
         "overall_away": 17.45,
         "recent_home": 1.16,
         "recent_away": 0.0,
-        "span_min": 1928.8
+        "span_min": 1946.5
       }
     },
     "direction": "home",
@@ -182834,7 +182995,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 01:30:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六017",
     "sina_odds": {
       "initial_odds": {
@@ -182891,7 +183052,7 @@
         "overall_away": 5.13,
         "recent_home": -1.74,
         "recent_away": 0.99,
-        "span_min": 690.7
+        "span_min": 708.4
       }
     },
     "direction": "away",
@@ -196575,7 +196736,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 01:30:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六018",
     "sina_odds": {
       "initial_odds": {
@@ -196598,7 +196759,7 @@
         "draw": 1.081,
         "away": 1.148
       },
-      "odds_history_count": 0,
+      "odds_history_count": 3,
       "asia": {
         "company": "威*",
         "initial": {
@@ -196632,7 +196793,7 @@
         "overall_away": -5.92,
         "recent_home": -0.56,
         "recent_away": 0.95,
-        "span_min": 2723.8
+        "span_min": 2741.5
       }
     },
     "direction": "home",
@@ -209110,7 +209271,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 01:30:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:05+08:00",
     "match_no": "周六019",
     "sina_odds": {
       "initial_odds": {
@@ -209167,7 +209328,7 @@
         "overall_away": -1.43,
         "recent_home": 1.69,
         "recent_away": 0.0,
-        "span_min": 2034.4
+        "span_min": 2052.1
       }
     },
     "direction": "away",
@@ -221866,7 +222027,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 03:45:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六020",
     "sina_odds": {
       "initial_odds": {
@@ -221923,7 +222084,7 @@
         "overall_away": 5.68,
         "recent_home": -1.64,
         "recent_away": 3.33,
-        "span_min": 1477.4
+        "span_min": 1495.1
       }
     },
     "direction": "home",
@@ -235900,7 +236061,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 03:45:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六021",
     "sina_odds": {
       "initial_odds": {
@@ -235923,7 +236084,7 @@
         "draw": 0.979,
         "away": 1.036
       },
-      "odds_history_count": 9,
+      "odds_history_count": 11,
       "asia": {
         "company": "威*",
         "initial": {
@@ -235957,7 +236118,7 @@
         "overall_away": -4.93,
         "recent_home": -2.87,
         "recent_away": -1.03,
-        "span_min": 295.0
+        "span_min": 312.7
       }
     },
     "direction": "away",
@@ -237374,8 +237535,8 @@
               "team_B_short_name": "坎布尔",
               "team_B_logo": "https://sd.qunliao.info/fastdfs3/M00/B5/7B/ChOxM1xC2N2ANvoHAAAQydbWJ04629.png",
               "team_B_href": "dongqiudi:///team/50001047",
-              "match_href": "dongqiudi:///match/54537036",
-              "start_time": "2026-08-01 09:00:00",
+              "match_href": "dongqiudi:///match/54537872",
+              "start_time": "2026-08-01 15:30:00",
               "competition_type": "friendly",
               "main_team": "team_B",
               "side": "away",
@@ -237385,7 +237546,7 @@
               "fs_B": 1,
               "hts_A": 1,
               "hts_B": 0,
-              "first_goal": "conceded",
+              "first_goal": "none",
               "other_score": "",
               "color": "lose",
               "tags": {
@@ -241385,7 +241546,7 @@
         },
         "goal_time_distribution": {
           "home": {
-            "sample_matches": 19,
+            "sample_matches": 18,
             "buckets": {
               "1-15": {
                 "scored": 6,
@@ -241393,19 +241554,19 @@
               },
               "16-30": {
                 "scored": 5,
-                "conceded": 9
+                "conceded": 8
               },
               "31-45": {
                 "scored": 5,
                 "conceded": 3
               },
               "46-60": {
-                "scored": 7,
-                "conceded": 4
+                "scored": 6,
+                "conceded": 3
               },
               "61-75": {
                 "scored": 2,
-                "conceded": 4
+                "conceded": 3
               },
               "76-90": {
                 "scored": 12,
@@ -244250,8 +244411,8 @@
             "team_B_short_name": "坎布尔",
             "team_B_logo": "https://sd.qunliao.info/fastdfs3/M00/B5/7B/ChOxM1xC2N2ANvoHAAAQydbWJ04629.png",
             "team_B_href": "dongqiudi:///team/50001047",
-            "match_href": "dongqiudi:///match/54537036",
-            "start_time": "2026-08-01 09:00:00",
+            "match_href": "dongqiudi:///match/54537872",
+            "start_time": "2026-08-01 15:30:00",
             "competition_type": "friendly",
             "main_team": "team_B",
             "side": "away",
@@ -244261,7 +244422,7 @@
             "fs_B": 1,
             "hts_A": 1,
             "hts_B": 0,
-            "first_goal": "conceded",
+            "first_goal": "none",
             "other_score": "",
             "color": "lose",
             "tags": {
@@ -248261,7 +248422,7 @@
       },
       "goal_time_distribution": {
         "home": {
-          "sample_matches": 19,
+          "sample_matches": 18,
           "buckets": {
             "1-15": {
               "scored": 6,
@@ -248269,19 +248430,19 @@
             },
             "16-30": {
               "scored": 5,
-              "conceded": 9
+              "conceded": 8
             },
             "31-45": {
               "scored": 5,
               "conceded": 3
             },
             "46-60": {
-              "scored": 7,
-              "conceded": 4
+              "scored": 6,
+              "conceded": 3
             },
             "61-75": {
               "scored": 2,
-              "conceded": 4
+              "conceded": 3
             },
             "76-90": {
               "scored": 12,
@@ -250027,7 +250188,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 04:00:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六022",
     "sina_odds": {
       "initial_odds": {
@@ -250084,7 +250245,7 @@
         "overall_away": 19.76,
         "recent_home": -3.14,
         "recent_away": 5.21,
-        "span_min": 2723.8
+        "span_min": 2741.5
       }
     },
     "direction": "home",
@@ -263051,7 +263212,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-29 04:00:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六023",
     "sina_odds": {
       "initial_odds": {
@@ -263108,7 +263269,7 @@
         "overall_away": -4.25,
         "recent_home": 2.5,
         "recent_away": -4.79,
-        "span_min": 1928.8
+        "span_min": 1946.5
       }
     },
     "direction": "away",
@@ -275599,7 +275760,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 13:00:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六001",
     "sina_odds": {
       "initial_odds": {
@@ -275656,7 +275817,7 @@
         "overall_away": 1.2,
         "recent_home": -0.88,
         "recent_away": -0.78,
-        "span_min": 777.3
+        "span_min": 795.0
       }
     },
     "direction": "away",
@@ -287919,7 +288080,7 @@
     "factor_missing": [],
     "draw_alert": "balanced_draw",
     "kickoff": "2026-11-28 15:00:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六002",
     "sina_odds": {
       "initial_odds": {
@@ -287976,7 +288137,7 @@
         "overall_away": 25.46,
         "recent_home": -3.64,
         "recent_away": 7.11,
-        "span_min": 2723.8
+        "span_min": 2741.5
       }
     },
     "direction": "home",
@@ -298921,7 +299082,7 @@
     "factor_missing": [],
     "draw_alert": null,
     "kickoff": "2026-11-28 16:40:00",
-    "as_of": "2026-11-28T21:41:36+08:00",
+    "as_of": "2026-11-28T21:58:06+08:00",
     "match_no": "周六003",
     "sina_odds": {
       "initial_odds": {
@@ -298978,7 +299139,7 @@
         "overall_away": 5.7,
         "recent_home": -3.82,
         "recent_away": 1.49,
-        "span_min": 1662.7
+        "span_min": 1680.4
       }
     },
     "direction": "away",

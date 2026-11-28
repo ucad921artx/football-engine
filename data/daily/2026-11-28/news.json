@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-28 21:00:15",
+ "generated_at": "2026-11-28 22:00:14",
  "source": "直播吧足球频道",
  "source_url": "https://news.zhibo8.com/zuqiu/",
- "total_scanned": 631,
- "matched_total": 70,
+ "total_scanned": 623,
+ "matched_total": 75,
  "limit": 120,
  "counts": {
-  "injury": 9,
-  "other": 46,
-  "transfer": 15
+  "injury": 10,
+  "other": 51,
+  "transfer": 14
  },
  "items": [
   {
@@ -74,8 +74,34 @@
   },
   {
    "date": "2026-11-28",
-   "title": "德天空：穆西亚拉腿部有炎症仍主动要求出战 拜仁预期将伤缺4-6周",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09d207a241cnative.htm",
+   "title": "曼联vs布伦特福德：B费 齐尔克泽 多尔古先发，姆伯莫 库尼亚替补",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a850bd9653native.htm",
+   "teams": [
+    "曼彻斯特联",
+    "布伦特福德"
+   ],
+   "match_ids": [
+    "2026-11-28_周六011"
+   ],
+   "kind": "injury"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "拜仁客战汉堡首发：19岁埃沃拉先发，博伊、卡尔、金玟哉出战",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a802a68195native.htm",
+   "teams": [
+    "汉堡",
+    "拜仁慕尼黑"
+   ],
+   "match_ids": [
+    "2026-11-28_周六009"
+   ],
+   "kind": "injury"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "19岁小将！拜仁官媒晒诺亚·科乔-埃武拉首次德甲首发臂章",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ad9b459ad0native.htm",
    "teams": [
     "拜仁慕尼黑"
    ],
@@ -104,20 +130,6 @@
     "国际米兰"
    ],
    "match_ids": [
-    "2026-11-28_周六020"
-   ],
-   "kind": "injury"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "替补建功，官方：劳塔罗当选国米2-0斯图加特队内最佳球员",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-27/6b094db4652f9native.htm",
-   "teams": [
-    "斯图加特",
-    "国际米兰"
-   ],
-   "match_ids": [
-    "2026-11-28_周六018",
     "2026-11-28_周六020"
    ],
    "kind": "injury"
@@ -175,6 +187,18 @@
   },
   {
    "date": "2026-11-28",
+   "title": "认为新球场建设是纯粹房地产和金融投机，国米球迷本轮赛前将抗议",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ad78b307eenative.htm",
+   "teams": [
+    "国际米兰"
+   ],
+   "match_ids": [
+    "2026-11-28_周六020"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
    "title": "西甲彩经：贝蒂斯全取三分，马竞延续连胜",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a175a5fb5bnative.htm",
    "teams": [
@@ -183,6 +207,18 @@
    ],
    "match_ids": [
     "2026-11-28_周六005",
+    "2026-11-28_周六019"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "菲利克斯：在马竞不顺利既有我的错也有其他人的错，我吸取了教训",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ad4b2242a3native.htm",
+   "teams": [
+    "马德里竞技"
+   ],
+   "match_ids": [
     "2026-11-28_周六019"
    ],
    "kind": "other"
@@ -327,13 +363,14 @@
   },
   {
    "date": "2026-11-28",
-   "title": "斯图加特后卫沙博特：我曾为国青队效力多年，希望未来入选成年队",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a1ba3a768fnative.htm",
+   "title": "曼联将迎战布伦特福德，记者：B费已随队抵达老特拉福德球场",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ad967afeb3native.htm",
    "teams": [
-    "斯图加特"
+    "曼彻斯特联",
+    "布伦特福德"
    ],
    "match_ids": [
-    "2026-11-28_周六018"
+    "2026-11-28_周六011"
    ],
    "kind": "other"
   },
@@ -387,6 +424,18 @@
    "match_ids": [
     "2026-11-28_周六015",
     "2026-11-28_周六020"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "意媒：恩德里克父亲曾为儿子有球踢露宿帕尔梅拉斯球场售票处檐下",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ad7ec22f3fnative.htm",
+   "teams": [
+    "帕尔梅拉斯"
+   ],
+   "match_ids": [
+    "2026-11-28_周六023"
    ],
    "kind": "other"
   },
@@ -517,6 +566,18 @@
   },
   {
    "date": "2026-11-28",
+   "title": "图片报介绍拜仁小将：16岁阿索莫身高1米9，19岁卡多佐两边皆可踢",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0adb0e83973native.htm",
+   "teams": [
+    "拜仁慕尼黑"
+   ],
+   "match_ids": [
+    "2026-11-28_周六009"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
    "title": "加利亚尼谈参选意足协主席原因：尤文、国米和米兰都改变了想法",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09a882b2c7enative.htm",
    "teams": [
@@ -536,6 +597,18 @@
    ],
    "match_ids": [
     "2026-11-28_周六020"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "主场首秀！波切蒂诺登上曼联场刊封面：来到曼联我深感荣幸与自豪",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ad931bbd59native.htm",
+   "teams": [
+    "曼彻斯特联"
+   ],
+   "match_ids": [
+    "2026-11-28_周六011"
    ],
    "kind": "other"
   },
@@ -765,18 +838,6 @@
    "date": "2026-11-28",
    "title": "罗马诺：皇马不想损害与曼联的关系，正商谈JJ·加布里埃尔转会",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a0eebb31b0native.htm",
-   "teams": [
-    "曼彻斯特联"
-   ],
-   "match_ids": [
-    "2026-11-28_周六011"
-   ],
-   "kind": "transfer"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "罗马诺：曼联激活B费续约条款只是保护措施 不意味球员百分百留队",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a10ab6ef2fnative.htm",
    "teams": [
     "曼彻斯特联"
    ],

@@ -1,14 +1,14 @@
 {
   "version": 1,
   "date": "2026-11-28",
-  "created_at": "2026-11-28T13:58:06Z",
+  "created_at": "2026-11-28T15:10:05Z",
   "inputs": {
     "import_manifest": {
       "import_date": "2026-11-28",
       "source": "merged(sina+500wan)",
       "fixture_count": 52,
-      "sha256": "9e718801c9f5af88c1498b49ac1668231e63f12c6e11d878d74b213471c6374c",
-      "timestamp": "2026-11-28T13:50:25.701306",
+      "sha256": "14165ff3e089c329eb50a42988398a0ea4a531f5712489e6e16b0793f8543886",
+      "timestamp": "2026-11-28T15:00:57.531900",
       "fallback_used": true
     },
     "config_prediction": "71b672b50204f57a9d2f288e6d1a9e158abed3967217ac86da7591925db1d2ce",
@@ -23,10 +23,10 @@
     }
   },
   "outputs": {
-    "predictions_hash": "ba6a831f52ea1f1341ade95936954c408a13f3e1c3d3c3473e5e31c17fcedbbf",
+    "predictions_hash": "bb8c0cc0f32b3fc8487f46a72fbf7c709e157683d54c43d3891c5e0309e504fb",
     "predictions_count": 23,
-    "betting_plan_hash": "1a2734ed7f3bf2c80bd15c50b82e8b8391a72b253c2dd951b921e479dcfddf6a",
+    "betting_plan_hash": "48994dc18929f20e0db4bdd8d38661355ca8690ee5cd625373df21fa505e4daf",
     "total_stake": 500.0
   },
-  "bundle_sha256": "436d774afa9332e6f82a9ee135e4d599420374a26de2db7e15e9355d03544214"
+  "bundle_sha256": "dcb0c088f034451a362b053f5b0db4ff2bff1f308a5cccb59361dd6e9ba691f5"
 }

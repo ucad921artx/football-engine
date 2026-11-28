@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28 22:00:14",
+ "generated_at": "2026-11-28 23:12:37",
  "source": "直播吧足球频道",
  "source_url": "https://news.zhibo8.com/zuqiu/",
- "total_scanned": 623,
- "matched_total": 75,
+ "total_scanned": 626,
+ "matched_total": 78,
  "limit": 120,
  "counts": {
-  "injury": 10,
-  "other": 51,
+  "injury": 12,
+  "other": 52,
   "transfer": 14
  },
  "items": [
@@ -49,6 +49,18 @@
   },
   {
    "date": "2026-11-28",
+   "title": "罗马诺：海文今日落选曼联大名单，他预计将在冬窗离队",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ae5570feb4native.htm",
+   "teams": [
+    "曼彻斯特联"
+   ],
+   "match_ids": [
+    "2026-11-28_周六011"
+   ],
+   "kind": "injury"
+  },
+  {
+   "date": "2026-11-28",
    "title": "米体：齐沃将在国米对阵热那亚的比赛中，进行最多6处轮换",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a103187dc6native.htm",
    "teams": [
@@ -57,18 +69,6 @@
    ],
    "match_ids": [
     "2026-11-28_周六020"
-   ],
-   "kind": "injury"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "标晚预测曼联今晚首发：B费、库尼亚、姆伯莫先发 马奎尔替补",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a97f6ad594native.htm",
-   "teams": [
-    "曼彻斯特联"
-   ],
-   "match_ids": [
-    "2026-11-28_周六011"
    ],
    "kind": "injury"
   },
@@ -95,6 +95,31 @@
    ],
    "match_ids": [
     "2026-11-28_周六009"
+   ],
+   "kind": "injury"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "拜仁vs汉堡共计5名青少年球员首发出场，德甲自2014年首次出现",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ae5caaa0fenative.htm",
+   "teams": [
+    "汉堡",
+    "拜仁慕尼黑"
+   ],
+   "match_ids": [
+    "2026-11-28_周六009"
+   ],
+   "kind": "injury"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "共2.2亿欧！天空：曼联去年重金买下的三名前锋，今天无一人首发",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ade881cba0native.htm",
+   "teams": [
+    "曼彻斯特联"
+   ],
+   "match_ids": [
+    "2026-11-28_周六011"
    ],
    "kind": "injury"
   },
@@ -136,6 +161,18 @@
   },
   {
    "date": "2026-11-28",
+   "title": "马里奥·武什科维奇：时隔四年重回赛场，首战就踢拜仁，我很激动",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0aeaa2cbe59native.htm",
+   "teams": [
+    "拜仁慕尼黑"
+   ],
+   "match_ids": [
+    "2026-11-28_周六009"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
    "title": "阿迪推出拜仁2026-27赛季复古球衣，致敬球队70年代经典主场战袍",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a7db7086abnative.htm",
    "teams": [
@@ -174,6 +211,19 @@
   },
   {
    "date": "2026-11-28",
+   "title": "这次怎么说？曼联英超主场迎战布伦特福德5战全胜 历史胜率100%",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ae3cdb5bafnative.htm",
+   "teams": [
+    "曼彻斯特联",
+    "布伦特福德"
+   ],
+   "match_ids": [
+    "2026-11-28_周六011"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
    "title": "记者：拜仁小将阿索莫将进入对汉堡的名单，俱乐部非常看好他",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0abc976890bnative.htm",
    "teams": [
@@ -194,6 +244,18 @@
    ],
    "match_ids": [
     "2026-11-28_周六020"
+   ],
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "角球险些直接进球！基米希角球直接旋向球门，汉堡门将奋力扑出",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ae64a483danative.htm",
+   "teams": [
+    "汉堡"
+   ],
+   "match_ids": [
+    "2026-11-28_周六009"
    ],
    "kind": "other"
   },
@@ -277,18 +339,6 @@
   },
   {
    "date": "2026-11-28",
-   "title": "米兰旧将：阿莫林在曼联过于死板固执，如今懂得反思更成熟坚定",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09eb6d29806native.htm",
-   "teams": [
-    "曼彻斯特联"
-   ],
-   "match_ids": [
-    "2026-11-28_周六011"
-   ],
-   "kind": "other"
-  },
-  {
-   "date": "2026-11-28",
    "title": "米体：联赛和欧冠国米判若两队，12轮联赛丢17球，欧冠5场丢6球",
    "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a58a7274f3native.htm",
    "teams": [
@@ -337,11 +387,10 @@
   },
   {
    "date": "2026-11-28",
-   "title": "波帅主场首秀，曼联近10次对阵布伦特福德6胜1平3负占据优势",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a3929e9cb5native.htm",
+   "title": "波帅主场首秀！曼联球迷赛前欢迎波帅、抗议格雷泽家族",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0aecae354a3native.htm",
    "teams": [
-    "曼彻斯特联",
-    "布伦特福德"
+    "曼彻斯特联"
    ],
    "match_ids": [
     "2026-11-28_周六011"
@@ -504,20 +553,8 @@
   },
   {
    "date": "2026-11-28",
-   "title": "小蜜蜂主帅：这依然是曼联依然是老特拉福德 很清楚对手极具实力",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ab2a145725native.htm",
-   "teams": [
-    "曼彻斯特联"
-   ],
-   "match_ids": [
-    "2026-11-28_周六011"
-   ],
-   "kind": "other"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "太阳报：拉门斯重蹈奥纳纳覆辙，曼联门将屡现失误不利于职业生涯",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a98c3bbbdbnative.htm",
+   "title": "将战波尔图！葡体主帅：他们的高位逼抢甚至比曼联更凶猛",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ae70cccb5bnative.htm",
    "teams": [
     "曼彻斯特联"
    ],
@@ -860,13 +897,13 @@
   },
   {
    "date": "2026-11-28",
-   "title": "小雷：曼联续约B费是在保护自己的资产，他们不会降级",
-   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a77863b4f4native.htm",
+   "title": "体育法律师：小蜘蛛是巴萨马竞争斗的受害者，他本可单方面解约",
+   "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ae90532bbenative.htm",
    "teams": [
-    "曼彻斯特联"
+    "马德里竞技"
    ],
    "match_ids": [
-    "2026-11-28_周六011"
+    "2026-11-28_周六019"
    ],
    "kind": "transfer"
   },

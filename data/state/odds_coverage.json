@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-11-28T13:49:57",
+  "generated_at": "2026-11-28T15:00:23",
   "total_matches": 2254,
   "no_kickoff_time": 0,
   "snapshots": {
-    "mean": 4.12,
+    "mean": 4.13,
     "median": 4,
-    "max": 26,
+    "max": 27,
     "dist": {
-      "1": 219,
-      "2": 392,
+      "1": 218,
+      "2": 393,
       "3": 512,
-      "4": 407,
+      "4": 405,
       "5": 244,
-      "6": 135,
+      "6": 133,
       "7": 107,
-      "8": 78,
-      "9": 58,
+      "8": 82,
+      "9": 57,
       "10": 37,
-      "11": 32,
-      "12": 9,
-      "13": 11,
-      "14": 3,
-      "15": 3,
-      "16": 3,
-      "17": 1,
-      "19": 1,
-      "21": 1,
-      "26": 1
+      "11": 30,
+      "12": 12,
+      "13": 8,
+      "14": 5,
+      "15": 4,
+      "16": 1,
+      "17": 3,
+      "20": 1,
+      "22": 1,
+      "27": 1
     }
   },
   "multi_snapshot": {
-    "n": 2035,
-    "ratio": 0.9028
+    "n": 2036,
+    "ratio": 0.9033
   },
-  "odds_actually_moved": 2017,
-  "odds_flat": 237,
+  "odds_actually_moved": 2018,
+  "odds_flat": 236,
   "gap_hours": {
     "median": 4.0,
-    "mean": 4.84,
+    "mean": 4.83,
     "p90": 9.59
   },
   "lead_to_kickoff_hours": {
-    "median_last": 10.25,
-    "p10_last": 2.58,
+    "median_last": 10.22,
+    "p10_last": 2.54,
     "p90_last": 15.33,
     "median_first": 23.41
   },
   "closing_coverage": {
     "window_h": 2.0,
     "n": 82,
-    "ratio": 0.0374,
-    "assessable": 2195,
-    "pending_kickoff": 59,
-    "post_kickoff_last": 93,
-    "stopped_before_kickoff": 2161
+    "ratio": 0.0371,
+    "assessable": 2211,
+    "pending_kickoff": 43,
+    "post_kickoff_last": 95,
+    "stopped_before_kickoff": 2159
   },
   "near_close_coverage": {
     "window_h": 6.0,
-    "n": 422,
-    "ratio": 0.1923
+    "n": 424,
+    "ratio": 0.1918
   },
   "last_collection_day_offset": {
     "0": 883,
@@ -72,7 +72,7 @@
     },
     "1": {
       "n": 197,
-      "median_lead": 10.47
+      "median_lead": 10.35
     },
     "2": {
       "n": 259,
@@ -120,7 +120,7 @@
     },
     "13": {
       "n": 47,
-      "median_lead": -1.54
+      "median_lead": -1.68
     },
     "14": {
       "n": 21,
@@ -128,11 +128,11 @@
     },
     "15": {
       "n": 46,
-      "median_lead": 0.62
+      "median_lead": 0.46
     },
     "16": {
       "n": 27,
-      "median_lead": 1.77
+      "median_lead": 1.66
     },
     "17": {
       "n": 20,
@@ -152,7 +152,7 @@
     },
     "21": {
       "n": 149,
-      "median_lead": 6.33
+      "median_lead": 6.26
     },
     "22": {
       "n": 174,
@@ -160,7 +160,7 @@
     },
     "23": {
       "n": 122,
-      "median_lead": 8.38
+      "median_lead": 8.0
     }
   },
   "healthy": false,

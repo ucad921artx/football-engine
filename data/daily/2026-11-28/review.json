@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "n_matches": 14,
-  "hit_rate": 0.7143,
-  "hits": 10,
+  "n_matches": 16,
+  "hit_rate": 0.75,
+  "hits": 12,
   "source_brier": {
-    "model": 0.5759,
-    "market": 0.5556,
-    "djyy": 0.5891,
-    "final": 0.5644
+    "model": 0.5564,
+    "market": 0.5238,
+    "djyy": 0.5585,
+    "final": 0.5429
   },
   "by_league": {
     "日职": {
@@ -35,10 +35,10 @@
       "avg_brier": 0.883
     },
     "意甲": {
-      "n": 1,
+      "n": 2,
       "hit_rate": 1.0,
-      "wilson_lower": 0.2065,
-      "avg_brier": 0.3487
+      "wilson_lower": 0.3424,
+      "avg_brier": 0.326
     },
     "德甲": {
       "n": 4,
@@ -57,6 +57,12 @@
       "hit_rate": 1.0,
       "wilson_lower": 0.2065,
       "avg_brier": 0.4063
+    },
+    "挪超": {
+      "n": 1,
+      "hit_rate": 1.0,
+      "wilson_lower": 0.2065,
+      "avg_brier": 0.4822
     }
   },
   "by_confidence_tier": {
@@ -67,16 +73,16 @@
       "avg_brier": 0.6063
     },
     "mid": {
-      "n": 11,
-      "hit_rate": 0.8182,
-      "wilson_lower": 0.523,
-      "avg_brier": 0.5169
+      "n": 12,
+      "hit_rate": 0.8333,
+      "wilson_lower": 0.552,
+      "avg_brier": 0.514
     },
     "high": {
-      "n": 1,
-      "hit_rate": 0.0,
-      "wilson_lower": 0.0,
-      "avg_brier": 1.0031
+      "n": 2,
+      "hit_rate": 0.5,
+      "wilson_lower": 0.0945,
+      "avg_brier": 0.6533
     }
   },
   "by_odds_band": {
@@ -99,24 +105,24 @@
       "avg_brier": 0.595
     },
     "L2 热(1.5-1.8)": {
-      "n": 1,
+      "n": 3,
       "hit_rate": 1.0,
-      "wilson_lower": 0.2065,
-      "avg_brier": 0.5216
+      "wilson_lower": 0.4385,
+      "avg_brier": 0.4357
     }
   },
   "score_stats": {
     "top1": 1,
-    "top3": 4,
-    "top5": 4,
-    "top8": 6,
-    "any": 6
+    "top3": 6,
+    "top5": 6,
+    "top8": 8,
+    "any": 8
   },
   "score_rank_hist": {
     "3": 2,
     "7": 1,
     "8": 1,
-    "2": 1,
+    "2": 3,
     "1": 1
   },
   "score_source_stats": {
@@ -125,30 +131,30 @@
       "hits": 0
     },
     "mc": {
-      "n": 6,
-      "hits": 4
+      "n": 8,
+      "hits": 6
     }
   },
   "market_signal_stats": {
-    "n": 14,
-    "hits": 7
+    "n": 16,
+    "hits": 8
   },
   "layered": {
-    "log_loss_final": 0.9545,
-    "rps_final": 0.2119,
-    "rps_market": 0.2092,
+    "log_loss_final": 0.9245,
+    "rps_final": 0.2066,
+    "rps_market": 0.199,
     "goal_framework": {
-      "n": 14,
-      "hits": 8
+      "n": 16,
+      "hits": 10
     },
     "prob_bands": {
       "40-50%": {
-        "n": 8,
-        "hit_rate": 0.875
+        "n": 9,
+        "hit_rate": 0.8889
       },
       "50-60%": {
-        "n": 4,
-        "hit_rate": 0.5
+        "n": 5,
+        "hit_rate": 0.6
       },
       "<40%": {
         "n": 2,
@@ -157,8 +163,8 @@
     },
     "freshness_groups": {
       "ok": {
-        "n": 7,
-        "hit_rate": 0.7143
+        "n": 9,
+        "hit_rate": 0.7778
       },
       "watch": {
         "n": 7,
@@ -171,15 +177,15 @@
       "dimension": "outcome",
       "key": "all",
       "outcome": "draw",
-      "predicted_avg": 0.2566,
-      "actual_rate": 0.1429,
-      "gap": 0.1138,
-      "n": 14,
+      "predicted_avg": 0.2536,
+      "actual_rate": 0.125,
+      "gap": 0.1286,
+      "n": 16,
       "severity": "warn",
       "suggested_action": "increase market_weight (trust market on draws)"
     }
   ],
   "total_pnl": 0.0,
-  "generated_at": "2026-11-28T17:55:47.311493",
-  "sha256": "1e92feee37f20acbd9792ef1ffd031ec"
+  "generated_at": "2026-11-28T19:03:59.983488",
+  "sha256": "3fb6044e9d09ef9d54ac374cc3781b35"
 }

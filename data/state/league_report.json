@@ -1,8 +1,8 @@
 {
   "n_leagues": 45,
-  "n_matches": 1683,
+  "n_matches": 1685,
   "external_added": 29,
-  "generated_at": "2026-11-28T17:57:23.442219",
+  "generated_at": "2026-11-28T19:05:28.481175",
   "leagues": [
     {
       "league": "西甲",
@@ -23,20 +23,20 @@
     },
     {
       "league": "意甲",
-      "n": 120,
-      "hit_rate": 0.6333,
+      "n": 121,
+      "hit_rate": 0.6364,
       "avg_odds": 1.714,
-      "roi": 0.0342,
-      "avg_confidence": 0.2253,
+      "roi": 0.0397,
+      "avg_confidence": 0.2255,
       "verdict": "观望",
       "recent_n": 5,
       "recent_hits": 2,
       "recent_hit_rate": 0.4,
-      "recent_roi": -0.476,
+      "recent_roi": -0.414,
       "recent10_n": 10,
       "recent10_hits": 6,
       "recent10_hit_rate": 0.6,
-      "recent10_roi": -0.162
+      "recent10_roi": -0.107
     },
     {
       "league": "欧冠",
@@ -141,6 +141,23 @@
       "recent10_roi": -0.338
     },
     {
+      "league": "挪超",
+      "n": 65,
+      "hit_rate": 0.6154,
+      "avg_odds": 1.759,
+      "roi": 0.0237,
+      "avg_confidence": 0.2504,
+      "verdict": "观望",
+      "recent_n": 5,
+      "recent_hits": 3,
+      "recent_hit_rate": 0.6,
+      "recent_roi": -0.124,
+      "recent10_n": 10,
+      "recent10_hits": 7,
+      "recent10_hit_rate": 0.7,
+      "recent10_roi": 0.086
+    },
+    {
       "league": "巴甲",
       "n": 65,
       "hit_rate": 0.4154,
@@ -156,23 +173,6 @@
       "recent10_hits": 6,
       "recent10_hit_rate": 0.6,
       "recent10_roi": 0.057
-    },
-    {
-      "league": "挪超",
-      "n": 64,
-      "hit_rate": 0.6094,
-      "avg_odds": 1.761,
-      "roi": 0.0145,
-      "avg_confidence": 0.2518,
-      "verdict": "观望",
-      "recent_n": 5,
-      "recent_hits": 3,
-      "recent_hit_rate": 0.6,
-      "recent_roi": -0.148,
-      "recent10_n": 10,
-      "recent10_hits": 6,
-      "recent10_hit_rate": 0.6,
-      "recent10_roi": -0.075
     },
     {
       "league": "瑞典超",

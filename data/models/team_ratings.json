@@ -1188,13 +1188,13 @@
     "last_match_date": "2023-12-01"
   },
   "莫尔德": {
-    "elo": 1635.8,
-    "attack": 1.2662,
-    "defense": 1.0803,
-    "form": -0.0532,
+    "elo": 1622.0,
+    "attack": 1.2279,
+    "defense": 1.0953,
+    "form": -0.3372,
     "injury": 0.0,
     "rest_days": 14,
-    "last_match_date": "2026-11-01"
+    "last_match_date": "2026-11-28"
   },
   "布鲁日": {
     "elo": 1799.0,
@@ -2673,22 +2673,22 @@
     "last_match_date": "2026-11-26"
   },
   "都灵": {
-    "elo": 1544.7,
-    "attack": 0.9291,
-    "defense": 1.1012,
-    "form": -0.529,
+    "elo": 1537.5,
+    "attack": 0.9237,
+    "defense": 1.1142,
+    "form": -0.6703,
     "injury": 0.0,
-    "rest_days": 14,
-    "last_match_date": "2026-11-23"
+    "rest_days": 5,
+    "last_match_date": "2026-11-28"
   },
   "拉齐奥": {
-    "elo": 1823.7,
-    "attack": 1.291,
-    "defense": 0.9165,
-    "form": 0.6543,
+    "elo": 1830.9,
+    "attack": 1.2855,
+    "defense": 0.9123,
+    "form": 0.758,
     "injury": 0.0,
-    "rest_days": 7,
-    "last_match_date": "2026-11-08"
+    "rest_days": 14,
+    "last_match_date": "2026-11-28"
   },
   "热那亚": {
     "elo": 1600.9,
@@ -4410,13 +4410,13 @@
     "last_match_date": "2018-07-18"
   },
   "罗森博格": {
-    "elo": 1618.3,
-    "attack": 1.2605,
-    "defense": 1.059,
-    "form": 0.5091,
+    "elo": 1632.1,
+    "attack": 1.258,
+    "defense": 1.0409,
+    "form": 0.6564,
     "injury": 0.0,
-    "rest_days": 14,
-    "last_match_date": "2026-11-23"
+    "rest_days": 5,
+    "last_match_date": "2026-11-28"
   },
   "采列": {
     "elo": 1458.6,

@@ -1,14 +1,14 @@
 {
   "generated_at": "2026-11-28",
-  "total_matches": 1654,
+  "total_matches": 1655,
   "date_range": [
     "2026-07-19",
     "2026-11-28"
   ],
   "overall": {
-    "hit_rate": 0.5514,
-    "brier_final": 0.5724,
-    "brier_model": 0.6164,
+    "hit_rate": 0.5517,
+    "brier_final": 0.5723,
+    "brier_model": 0.6162,
     "brier_market": 0.568,
     "brier_djyy": 0.6161
   },
@@ -1539,21 +1539,21 @@
     },
     {
       "date": "2026-11-28",
-      "n": 13,
-      "hits": 9,
-      "hit_rate": 0.6923,
-      "cum_hit_rate": 0.5514,
-      "brier_final": 0.5766,
-      "brier_model": 0.5928,
-      "brier_market": 0.5488,
+      "n": 14,
+      "hits": 10,
+      "hit_rate": 0.7143,
+      "cum_hit_rate": 0.5517,
+      "brier_final": 0.5644,
+      "brier_model": 0.5759,
+      "brier_market": 0.5556,
       "brier_djyy": 0.5891,
       "pnl": 0.0
     }
   ],
   "rolling7": {
-    "n": 83,
-    "hit_rate": 0.5783,
-    "brier_final": 0.5646,
+    "n": 84,
+    "hit_rate": 0.5833,
+    "brier_final": 0.5628,
     "pnl": -50.0
   },
   "prev7": {
@@ -1638,9 +1638,9 @@
     },
     {
       "layer": "葡超",
-      "n": 55,
-      "hit_rate": 0.6,
-      "brier_final": 0.5204
+      "n": 56,
+      "hit_rate": 0.6071,
+      "brier_final": 0.5183
     },
     {
       "layer": "法甲",
@@ -1880,9 +1880,9 @@
     },
     {
       "layer": "L4 冷(2.2-3.0)",
-      "n": 96,
-      "hit_rate": 0.4479,
-      "brier_final": 0.6509
+      "n": 97,
+      "hit_rate": 0.4536,
+      "brier_final": 0.6484
     },
     {
       "layer": "3.0+",
@@ -1894,9 +1894,9 @@
   "by_conf_tier": [
     {
       "layer": "mid",
-      "n": 789,
-      "hit_rate": 0.4842,
-      "brier_final": 0.6256
+      "n": 790,
+      "hit_rate": 0.4848,
+      "brier_final": 0.6253
     },
     {
       "layer": "high",

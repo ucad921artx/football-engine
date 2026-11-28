@@ -1,47 +1,47 @@
 {
-  "total_matches": 1654,
+  "total_matches": 1655,
   "date_range": [
     "2026-07-19",
     "2026-11-28"
   ],
   "metrics": {
-    "brier": 0.5724,
-    "weighted_brier": 0.5692,
+    "brier": 0.5723,
+    "weighted_brier": 0.5691,
     "rps": 0.1974,
-    "weighted_rps": 0.1966,
-    "log_loss": 0.9645,
-    "hit_rate": 0.5532,
-    "ece": 0.0257
+    "weighted_rps": 0.1965,
+    "log_loss": 0.9644,
+    "hit_rate": 0.5535,
+    "ece": 0.0259
   },
   "draw_analysis": {
     "actual_draws": 389,
-    "actual_draw_rate": 0.2352,
+    "actual_draw_rate": 0.235,
     "predicted_draws": 44,
     "predicted_draw_rate": 0.0266,
     "max_draw_prob": 0.5081,
     "avg_draw_prob": 0.2457,
-    "draw_calibration_gap": 0.0105,
+    "draw_calibration_gap": 0.0107,
     "avg_market_draw": 0.2333,
-    "market_high_draw_n": 271,
+    "market_high_draw_n": 272,
     "market_high_draw_actual": 90,
-    "market_high_draw_rate": 0.3321
+    "market_high_draw_rate": 0.3309
   },
   "strategy_comparison": {
     "model": {
-      "hit_rate": 0.5514,
-      "n": 1654
+      "hit_rate": 0.5517,
+      "n": 1655
     },
     "market": {
-      "hit_rate": 0.5574,
-      "n": 1516
+      "hit_rate": 0.5577,
+      "n": 1517
     },
     "hybrid_v2": {
-      "hit_rate": 0.5185,
-      "n": 1516
+      "hit_rate": 0.5188,
+      "n": 1517
     },
     "market_d28": {
-      "hit_rate": 0.5303,
-      "n": 1516
+      "hit_rate": 0.53,
+      "n": 1517
     }
   },
   "by_league": {
@@ -118,10 +118,10 @@
       "rps": 0.2214
     },
     "葡超": {
-      "n": 55,
-      "hit_rate": 0.6,
-      "brier": 0.5204,
-      "rps": 0.1757
+      "n": 56,
+      "hit_rate": 0.6071,
+      "brier": 0.5183,
+      "rps": 0.1756
     },
     "法甲": {
       "n": 55,

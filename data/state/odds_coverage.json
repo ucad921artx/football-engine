@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:59:33",
+  "generated_at": "2026-11-28T17:55:08",
   "total_matches": 2283,
   "no_kickoff_time": 0,
   "snapshots": {
@@ -7,9 +7,9 @@
     "median": 3,
     "max": 27,
     "dist": {
-      "1": 247,
+      "1": 246,
       "2": 393,
-      "3": 512,
+      "3": 513,
       "4": 405,
       "5": 243,
       "6": 134,
@@ -31,11 +31,11 @@
     }
   },
   "multi_snapshot": {
-    "n": 2036,
-    "ratio": 0.8918
+    "n": 2037,
+    "ratio": 0.8922
   },
-  "odds_actually_moved": 2018,
-  "odds_flat": 265,
+  "odds_actually_moved": 2019,
+  "odds_flat": 264,
   "gap_hours": {
     "median": 4.0,
     "mean": 4.83,
@@ -50,16 +50,16 @@
   "closing_coverage": {
     "window_h": 2.0,
     "n": 82,
-    "ratio": 0.0371,
-    "assessable": 2213,
-    "pending_kickoff": 70,
+    "ratio": 0.0369,
+    "assessable": 2223,
+    "pending_kickoff": 60,
     "post_kickoff_last": 95,
     "stopped_before_kickoff": 2188
   },
   "near_close_coverage": {
     "window_h": 6.0,
     "n": 424,
-    "ratio": 0.1916
+    "ratio": 0.1907
   },
   "last_collection_day_offset": {
     "0": 883,

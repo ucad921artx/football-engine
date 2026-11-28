@@ -1,51 +1,16 @@
 {
-  "current_streak": -2,
-  "total_losses": 1116,
-  "total_wins": 1130,
+  "current_streak": -3,
+  "total_losses": 1119,
+  "total_wins": 1132,
   "halted": false,
   "halt_date": "",
-  "tier": 0,
-  "daily_pnl": -4.67,
+  "tier": 1,
+  "daily_pnl": 24.2022,
   "daily_date": "2026-11-29",
-  "weekly_pnl": -77.93,
+  "weekly_pnl": -49.05780000000001,
   "weekly_start": "2026-11-23",
   "peak_bankroll": 3945.8711000000003,
   "history": [
-    {
-      "date": "2026-11-12",
-      "won": true,
-      "pnl": 0.0,
-      "streak": 1,
-      "bankroll": 3738.31
-    },
-    {
-      "date": "2026-11-13",
-      "won": true,
-      "pnl": 0.0,
-      "streak": 2,
-      "bankroll": 3738.31
-    },
-    {
-      "date": "2026-11-13",
-      "won": false,
-      "pnl": 0.0,
-      "streak": -1,
-      "bankroll": 3738.31
-    },
-    {
-      "date": "2026-11-13",
-      "won": true,
-      "pnl": 0.0,
-      "streak": 1,
-      "bankroll": 3738.31
-    },
-    {
-      "date": "2026-11-13",
-      "won": true,
-      "pnl": 0.0,
-      "streak": 2,
-      "bankroll": 3738.31
-    },
     {
       "date": "2026-11-13",
       "won": true,
@@ -1410,6 +1375,41 @@
       "pnl": -4.67,
       "streak": -2,
       "bankroll": 3611.05
+    },
+    {
+      "date": "2026-11-29",
+      "won": true,
+      "pnl": 0.0,
+      "streak": 1,
+      "bankroll": 3606.38
+    },
+    {
+      "date": "2026-11-29",
+      "won": true,
+      "pnl": 39.49,
+      "streak": 2,
+      "bankroll": 3606.38
+    },
+    {
+      "date": "2026-11-29",
+      "won": false,
+      "pnl": -3.85,
+      "streak": -1,
+      "bankroll": 3645.87
+    },
+    {
+      "date": "2026-11-29",
+      "won": false,
+      "pnl": -2.84,
+      "streak": -2,
+      "bankroll": 3642.02
+    },
+    {
+      "date": "2026-11-29",
+      "won": false,
+      "pnl": -3.93,
+      "streak": -3,
+      "bankroll": 3639.18
     }
   ]
 }

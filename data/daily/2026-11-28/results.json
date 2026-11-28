@@ -115,5 +115,14 @@
     "away_team": "谢菲联",
     "half_home_score": 0,
     "half_away_score": 1
+  },
+  {
+    "match_id": "2026-11-28_周六014",
+    "home_score": 0,
+    "away_score": 2,
+    "home_team": "莫雷拉人",
+    "away_team": "圣克拉拉",
+    "half_home_score": 0,
+    "half_away_score": 1
   }
 ]

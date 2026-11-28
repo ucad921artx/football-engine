@@ -6372,13 +6372,13 @@
     "last_match_date": "2018-08-10"
   },
   "圣克拉拉": {
-    "elo": 1548.5,
-    "attack": 1.0295,
-    "defense": 0.8908,
-    "form": 0.1547,
+    "elo": 1575.0,
+    "attack": 1.0495,
+    "defense": 0.8539,
+    "form": 0.4083,
     "injury": 0.0,
     "rest_days": 14,
-    "last_match_date": "2026-10-26"
+    "last_match_date": "2026-11-28"
   },
   "韦斯卡": {
     "elo": 1517.4,
@@ -10746,13 +10746,13 @@
     "last_match_date": "2026-10-24"
   },
   "莫雷拉人": {
-    "elo": 1455.3,
-    "attack": 0.9241,
-    "defense": 1.2269,
-    "form": -0.657,
+    "elo": 1428.8,
+    "attack": 0.884,
+    "defense": 1.2276,
+    "form": -0.7599,
     "injury": 0.0,
-    "rest_days": 5,
-    "last_match_date": "2026-09-09"
+    "rest_days": 14,
+    "last_match_date": "2026-11-28"
   },
   "长崎航海": {
     "elo": 1451.3,

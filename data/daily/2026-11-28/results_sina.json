@@ -323,5 +323,30 @@
     "red_home": "0",
     "red_away": "1",
     "source": "sina"
+  },
+  {
+    "match_id": "3775680",
+    "match_no": "周六014",
+    "home_team": "莫雷拉人",
+    "away_team": "圣克拉拉",
+    "home_score": 0,
+    "away_score": 2,
+    "half_home_score": 0,
+    "half_away_score": 1,
+    "league": "葡超",
+    "match_time": "2026-11-28 23:30:00",
+    "status": "完赛",
+    "status_detail": "完赛",
+    "note": "",
+    "odds_home": 2.65,
+    "odds_draw": 2.7,
+    "odds_away": 2.55,
+    "corner_home": "5",
+    "corner_away": "6",
+    "yellow_home": "3",
+    "yellow_away": "3",
+    "red_home": "0",
+    "red_away": "0",
+    "source": "sina"
   }
 ]

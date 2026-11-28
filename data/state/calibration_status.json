@@ -1,9 +1,9 @@
 {
   "enabled": false,
   "method": "temperature",
-  "clean_n": 1208,
-  "val_delta_brier": -0.00109,
-  "t": -0.66,
-  "reason": "验证段无显著改善 (Δ=-0.0011, t=-0.66) → 维持关闭",
-  "decided_at": "2026-11-28T17:00:35"
+  "clean_n": 1209,
+  "val_delta_brier": -0.00073,
+  "t": -0.47,
+  "reason": "验证段无显著改善 (Δ=-0.0007, t=-0.47) → 维持关闭",
+  "decided_at": "2026-11-28T17:55:47"
 }

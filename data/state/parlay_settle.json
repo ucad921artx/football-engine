@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T23:56:11.282249+00:00",
+  "generated_at": "2026-11-29T03:33:57.256822+00:00",
   "parlay": {
-    "n_tickets": 143,
-    "n_pending": 4,
+    "n_tickets": 148,
+    "n_pending": 9,
     "n_settled": 139,
     "n_won": 38,
     "hit_rate": 0.2734,
     "stake": 774.61,
-    "stake_committed": 791.35,
-    "stake_pending": 16.74,
+    "stake_committed": 813.16,
+    "stake_pending": 38.55,
     "return": 947.2,
     "roi": 0.2228,
     "avg_odds": 6.92,
@@ -5689,6 +5689,206 @@
             "score": null,
             "odds": 2.65,
             "hit": false
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "type": "2串1",
+        "stake": 5.71,
+        "potential": 30.73,
+        "total_odds": 5.38,
+        "odds_source": null,
+        "note": "待赛",
+        "won": false,
+        "pending": true,
+        "leg_results": [
+          null,
+          null
+        ],
+        "return": 0.0,
+        "legs": [
+          {
+            "match": "2026-11-29_周日011",
+            "home": "富勒姆",
+            "away": "伯恩茅斯",
+            "sel": "away",
+            "score": null,
+            "odds": 2.29,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日001",
+            "home": "湘南海洋",
+            "away": "富山胜利",
+            "sel": "away",
+            "score": null,
+            "odds": 2.35,
+            "hit": null
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "type": "2串1",
+        "stake": 4.75,
+        "potential": 24.37,
+        "total_odds": 5.13,
+        "odds_source": null,
+        "note": "待赛",
+        "won": false,
+        "pending": true,
+        "leg_results": [
+          null,
+          null
+        ],
+        "return": 0.0,
+        "legs": [
+          {
+            "match": "2026-11-29_周日011",
+            "home": "富勒姆",
+            "away": "伯恩茅斯",
+            "sel": "away",
+            "score": null,
+            "odds": 2.29,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日004",
+            "home": "仁川联",
+            "away": "江原FC",
+            "sel": "home",
+            "score": null,
+            "odds": 2.24,
+            "hit": null
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "type": "2串1",
+        "stake": 4.31,
+        "potential": 22.69,
+        "total_odds": 5.26,
+        "odds_source": null,
+        "note": "待赛",
+        "won": false,
+        "pending": true,
+        "leg_results": [
+          null,
+          null
+        ],
+        "return": 0.0,
+        "legs": [
+          {
+            "match": "2026-11-29_周日004",
+            "home": "仁川联",
+            "away": "江原FC",
+            "sel": "home",
+            "score": null,
+            "odds": 2.24,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日001",
+            "home": "湘南海洋",
+            "away": "富山胜利",
+            "sel": "away",
+            "score": null,
+            "odds": 2.35,
+            "hit": null
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "type": "3串1",
+        "stake": 3.0,
+        "potential": 36.16,
+        "total_odds": 12.05,
+        "odds_source": null,
+        "note": "待赛",
+        "won": false,
+        "pending": true,
+        "leg_results": [
+          null,
+          null,
+          null
+        ],
+        "return": 0.0,
+        "legs": [
+          {
+            "match": "2026-11-29_周日011",
+            "home": "富勒姆",
+            "away": "伯恩茅斯",
+            "sel": "away",
+            "score": null,
+            "odds": 2.29,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日004",
+            "home": "仁川联",
+            "away": "江原FC",
+            "sel": "home",
+            "score": null,
+            "odds": 2.24,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日001",
+            "home": "湘南海洋",
+            "away": "富山胜利",
+            "sel": "away",
+            "score": null,
+            "odds": 2.35,
+            "hit": null
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "type": "3串4",
+        "stake": 4.04,
+        "potential": 28.11,
+        "total_odds": 6.96,
+        "odds_source": null,
+        "note": "待赛",
+        "won": false,
+        "pending": true,
+        "leg_results": [
+          null,
+          null,
+          null
+        ],
+        "return": 0.0,
+        "legs": [
+          {
+            "match": "2026-11-29_周日011",
+            "home": "富勒姆",
+            "away": "伯恩茅斯",
+            "sel": "away",
+            "score": null,
+            "odds": 2.29,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日004",
+            "home": "仁川联",
+            "away": "江原FC",
+            "sel": "home",
+            "score": null,
+            "odds": 2.24,
+            "hit": null
+          },
+          {
+            "match": "2026-11-29_周日001",
+            "home": "湘南海洋",
+            "away": "富山胜利",
+            "sel": "away",
+            "score": null,
+            "odds": 2.35,
+            "hit": null
           }
         ]
       }
@@ -36635,6 +36835,230 @@
                 "score": null,
                 "odds": 2.65,
                 "hit": false
+              }
+            ]
+          }
+        ]
+      },
+      "score_parlay": {
+        "stats": null,
+        "tickets": []
+      }
+    },
+    "2026-11-29": {
+      "parlay": {
+        "stats": {
+          "n_tickets": 5,
+          "n_pending": 5,
+          "n_settled": 0,
+          "n_won": 0,
+          "hit_rate": null,
+          "stake": 0,
+          "stake_committed": 21.81,
+          "stake_pending": 21.81,
+          "return": 0,
+          "roi": null,
+          "avg_odds": null,
+          "by_type": {}
+        },
+        "tickets": [
+          {
+            "date": "2026-11-29",
+            "type": "2串1",
+            "stake": 5.71,
+            "potential": 30.73,
+            "total_odds": 5.38,
+            "odds_source": null,
+            "note": "待赛",
+            "won": false,
+            "pending": true,
+            "leg_results": [
+              null,
+              null
+            ],
+            "return": 0.0,
+            "legs": [
+              {
+                "match": "2026-11-29_周日011",
+                "home": "富勒姆",
+                "away": "伯恩茅斯",
+                "sel": "away",
+                "score": null,
+                "odds": 2.29,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日001",
+                "home": "湘南海洋",
+                "away": "富山胜利",
+                "sel": "away",
+                "score": null,
+                "odds": 2.35,
+                "hit": null
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "type": "2串1",
+            "stake": 4.75,
+            "potential": 24.37,
+            "total_odds": 5.13,
+            "odds_source": null,
+            "note": "待赛",
+            "won": false,
+            "pending": true,
+            "leg_results": [
+              null,
+              null
+            ],
+            "return": 0.0,
+            "legs": [
+              {
+                "match": "2026-11-29_周日011",
+                "home": "富勒姆",
+                "away": "伯恩茅斯",
+                "sel": "away",
+                "score": null,
+                "odds": 2.29,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日004",
+                "home": "仁川联",
+                "away": "江原FC",
+                "sel": "home",
+                "score": null,
+                "odds": 2.24,
+                "hit": null
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "type": "2串1",
+            "stake": 4.31,
+            "potential": 22.69,
+            "total_odds": 5.26,
+            "odds_source": null,
+            "note": "待赛",
+            "won": false,
+            "pending": true,
+            "leg_results": [
+              null,
+              null
+            ],
+            "return": 0.0,
+            "legs": [
+              {
+                "match": "2026-11-29_周日004",
+                "home": "仁川联",
+                "away": "江原FC",
+                "sel": "home",
+                "score": null,
+                "odds": 2.24,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日001",
+                "home": "湘南海洋",
+                "away": "富山胜利",
+                "sel": "away",
+                "score": null,
+                "odds": 2.35,
+                "hit": null
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "type": "3串1",
+            "stake": 3.0,
+            "potential": 36.16,
+            "total_odds": 12.05,
+            "odds_source": null,
+            "note": "待赛",
+            "won": false,
+            "pending": true,
+            "leg_results": [
+              null,
+              null,
+              null
+            ],
+            "return": 0.0,
+            "legs": [
+              {
+                "match": "2026-11-29_周日011",
+                "home": "富勒姆",
+                "away": "伯恩茅斯",
+                "sel": "away",
+                "score": null,
+                "odds": 2.29,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日004",
+                "home": "仁川联",
+                "away": "江原FC",
+                "sel": "home",
+                "score": null,
+                "odds": 2.24,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日001",
+                "home": "湘南海洋",
+                "away": "富山胜利",
+                "sel": "away",
+                "score": null,
+                "odds": 2.35,
+                "hit": null
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "type": "3串4",
+            "stake": 4.04,
+            "potential": 28.11,
+            "total_odds": 6.96,
+            "odds_source": null,
+            "note": "待赛",
+            "won": false,
+            "pending": true,
+            "leg_results": [
+              null,
+              null,
+              null
+            ],
+            "return": 0.0,
+            "legs": [
+              {
+                "match": "2026-11-29_周日011",
+                "home": "富勒姆",
+                "away": "伯恩茅斯",
+                "sel": "away",
+                "score": null,
+                "odds": 2.29,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日004",
+                "home": "仁川联",
+                "away": "江原FC",
+                "sel": "home",
+                "score": null,
+                "odds": 2.24,
+                "hit": null
+              },
+              {
+                "match": "2026-11-29_周日001",
+                "home": "湘南海洋",
+                "away": "富山胜利",
+                "sel": "away",
+                "score": null,
+                "odds": 2.35,
+                "hit": null
               }
             ]
           }

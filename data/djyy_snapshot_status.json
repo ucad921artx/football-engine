@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-28T23:53:37Z",
-  "at_epoch": 1795910017,
+  "at": "2026-11-29T03:24:06Z",
+  "at_epoch": 1795922646,
   "ok": true,
   "reason": "",
-  "matches": 257,
-  "with_odds": 257,
+  "matches": 175,
+  "with_odds": 175,
   "snapshot_age_h": 0.0,
   "base": "https://djyylive.com",
   "source": "ci"

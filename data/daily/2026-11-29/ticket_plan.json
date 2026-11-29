@@ -1,0 +1,290 @@
+{
+  "stable": [],
+  "value": [
+    {
+      "match": "2026-11-29_周日004",
+      "sel": "home",
+      "odds": 2.24,
+      "stake": 150.0,
+      "prob": 0.448
+    }
+  ],
+  "lottery": [],
+  "total_stake": 150.0,
+  "expected_roi": 0.0033,
+  "bankroll": 3635.2481000000002,
+  "breaker_multiplier": 0.5,
+  "parlay": [
+    {
+      "type": "2串1",
+      "legs": [
+        {
+          "match": "2026-11-29_周日011",
+          "home": "富勒姆",
+          "away": "伯恩茅斯",
+          "league": "英超",
+          "sel": "away",
+          "odds": 2.29,
+          "prob": 0.485,
+          "cal_prob": 0.496,
+          "market_prob": 0.383,
+          "source": "fusion",
+          "hit_prob": 0.496
+        },
+        {
+          "match": "2026-11-29_周日001",
+          "home": "湘南海洋",
+          "away": "富山胜利",
+          "league": "日职乙",
+          "sel": "away",
+          "odds": 2.35,
+          "prob": 0.41,
+          "cal_prob": 0.478,
+          "market_prob": 0.374,
+          "source": "fusion",
+          "hit_prob": 0.478
+        }
+      ],
+      "total_odds": 5.38,
+      "model_ev": 0.14,
+      "cal_ev": 1.58,
+      "cal_roi": 0.2764,
+      "market_ev": -0.46,
+      "market_roi": -0.2293,
+      "hit_prob_cal": 0.237,
+      "recommended": true,
+      "stake": 5.71,
+      "n_bets": 1,
+      "potential": 30.73,
+      "worst_win": 0.0,
+      "note": "两场全中才赢",
+      "source": "calibrated"
+    },
+    {
+      "type": "2串1",
+      "legs": [
+        {
+          "match": "2026-11-29_周日011",
+          "home": "富勒姆",
+          "away": "伯恩茅斯",
+          "league": "英超",
+          "sel": "away",
+          "odds": 2.29,
+          "prob": 0.485,
+          "cal_prob": 0.496,
+          "market_prob": 0.383,
+          "source": "fusion",
+          "hit_prob": 0.496
+        },
+        {
+          "match": "2026-11-29_周日004",
+          "home": "仁川联",
+          "away": "江原FC",
+          "league": "K1联赛",
+          "sel": "home",
+          "odds": 2.24,
+          "prob": 0.448,
+          "cal_prob": 0.478,
+          "market_prob": 0.392,
+          "source": "fusion",
+          "hit_prob": 0.478
+        }
+      ],
+      "total_odds": 5.13,
+      "model_ev": 0.23,
+      "cal_ev": 1.03,
+      "cal_roi": 0.2167,
+      "market_ev": -0.46,
+      "market_roi": -0.2296,
+      "hit_prob_cal": 0.237,
+      "recommended": true,
+      "stake": 4.75,
+      "n_bets": 1,
+      "potential": 24.37,
+      "worst_win": 0.0,
+      "note": "两场全中才赢",
+      "source": "calibrated"
+    },
+    {
+      "type": "2串1",
+      "legs": [
+        {
+          "match": "2026-11-29_周日004",
+          "home": "仁川联",
+          "away": "江原FC",
+          "league": "K1联赛",
+          "sel": "home",
+          "odds": 2.24,
+          "prob": 0.448,
+          "cal_prob": 0.478,
+          "market_prob": 0.392,
+          "source": "fusion",
+          "hit_prob": 0.478
+        },
+        {
+          "match": "2026-11-29_周日001",
+          "home": "湘南海洋",
+          "away": "富山胜利",
+          "league": "日职乙",
+          "sel": "away",
+          "odds": 2.35,
+          "prob": 0.41,
+          "cal_prob": 0.478,
+          "market_prob": 0.374,
+          "source": "fusion",
+          "hit_prob": 0.478
+        }
+      ],
+      "total_odds": 5.26,
+      "model_ev": -0.07,
+      "cal_ev": 0.88,
+      "cal_roi": 0.2032,
+      "market_ev": -0.46,
+      "market_roi": -0.2287,
+      "hit_prob_cal": 0.229,
+      "recommended": true,
+      "stake": 4.31,
+      "n_bets": 1,
+      "potential": 22.69,
+      "worst_win": 0.0,
+      "note": "两场全中才赢",
+      "source": "calibrated"
+    },
+    {
+      "type": "3串1",
+      "legs": [
+        {
+          "match": "2026-11-29_周日011",
+          "home": "富勒姆",
+          "away": "伯恩茅斯",
+          "league": "英超",
+          "sel": "away",
+          "odds": 2.29,
+          "prob": 0.485,
+          "cal_prob": 0.496,
+          "market_prob": 0.383,
+          "source": "fusion",
+          "hit_prob": 0.496
+        },
+        {
+          "match": "2026-11-29_周日004",
+          "home": "仁川联",
+          "away": "江原FC",
+          "league": "K1联赛",
+          "sel": "home",
+          "odds": 2.24,
+          "prob": 0.448,
+          "cal_prob": 0.478,
+          "market_prob": 0.392,
+          "source": "fusion",
+          "hit_prob": 0.478
+        },
+        {
+          "match": "2026-11-29_周日001",
+          "home": "湘南海洋",
+          "away": "富山胜利",
+          "league": "日职乙",
+          "sel": "away",
+          "odds": 2.35,
+          "prob": 0.41,
+          "cal_prob": 0.478,
+          "market_prob": 0.374,
+          "source": "fusion",
+          "hit_prob": 0.478
+        }
+      ],
+      "total_odds": 12.05,
+      "model_ev": 0.15,
+      "cal_ev": 1.1,
+      "cal_roi": 0.367,
+      "market_ev": -0.65,
+      "market_roi": -0.3233,
+      "hit_prob_cal": 0.113,
+      "recommended": true,
+      "stake": 3.0,
+      "n_bets": 1,
+      "potential": 36.16,
+      "worst_win": 0.0,
+      "note": "三场全中才赢",
+      "source": "calibrated"
+    },
+    {
+      "type": "3串4",
+      "legs": [
+        {
+          "match": "2026-11-29_周日011",
+          "home": "富勒姆",
+          "away": "伯恩茅斯",
+          "league": "英超",
+          "sel": "away",
+          "odds": 2.29,
+          "prob": 0.485,
+          "cal_prob": 0.496,
+          "market_prob": 0.383,
+          "source": "fusion",
+          "hit_prob": 0.496
+        },
+        {
+          "match": "2026-11-29_周日004",
+          "home": "仁川联",
+          "away": "江原FC",
+          "league": "K1联赛",
+          "sel": "home",
+          "odds": 2.24,
+          "prob": 0.448,
+          "cal_prob": 0.478,
+          "market_prob": 0.392,
+          "source": "fusion",
+          "hit_prob": 0.478
+        },
+        {
+          "match": "2026-11-29_周日001",
+          "home": "湘南海洋",
+          "away": "富山胜利",
+          "league": "日职乙",
+          "sel": "away",
+          "odds": 2.35,
+          "prob": 0.41,
+          "cal_prob": 0.478,
+          "market_prob": 0.374,
+          "source": "fusion",
+          "hit_prob": 0.478
+        }
+      ],
+      "total_odds": 6.96,
+      "model_ev": null,
+      "cal_ev": 1.07,
+      "cal_roi": 0.2658,
+      "market_ev": -2.02,
+      "market_roi": -0.2527,
+      "hit_prob_cal": 0.113,
+      "recommended": true,
+      "stake": 4.04,
+      "n_bets": 4,
+      "potential": 28.11,
+      "worst_win": 10.26,
+      "note": "容错：错 1 场仍中 1 注 2串1（回 ¥10），全中 ¥56",
+      "source": "calibrated"
+    }
+  ],
+  "parlay_pool_n": 3,
+  "score_parlay": [],
+  "parlay_stake": 21.81,
+  "total_exposure": 171.81,
+  "_stake_note": "total_stake = Kelly 分配池（stable/value/lottery）；total_exposure = total_stake + parlay_stake，才是真实投注额",
+  "parlay_calibration": {
+    "overall": 0.5511,
+    "n": 1664,
+    "table": {
+      "0.35": 0.4259,
+      "0.4": 0.4781,
+      "0.45": 0.4961,
+      "0.5": 0.4851,
+      "0.55": 0.5291,
+      "0.6": 0.6573,
+      "0.65": 0.6947,
+      "0.7": 0.802
+    },
+    "note": "串关 EV 用账本校准命中率（模型概率高估，0.55-0.60 段仅 31.6% 命中）；推荐=校准EV>0"
+  }
+}
